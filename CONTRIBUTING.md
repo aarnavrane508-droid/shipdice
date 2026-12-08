@@ -1,10 +1,18 @@
-# Contributing
+# Maintenance policy
 
 ShipDice should get builders from indecision to action with minimal friction.
 
+## Owner-only code maintenance
+
+Only the repository owner, `aarnavrane508-droid` (maker credit: `@aarnavrane`), maintains and changes this codebase. External code contributions and pull requests are not accepted. The repository remains public for viewing; public visibility does not grant permission to push to this repository or a general license to reuse its code.
+
+Automated dependency-update pull requests are disabled. Dependency and GitHub Actions updates are reviewed and applied manually by the owner. CI verifies changes with read-only repository permissions, and Cloudflare Pages deploys the owner's `main` branch.
+
+The guidance below is for the owner's maintenance work. Private security reports remain welcome through the channel in [SECURITY.md](SECURITY.md).
+
 ## Local development
 
-Use Node.js 24 LTS (the CI version). Run `npm run dev`, `npm test`, and `npm run build`. There are no packages to install. Keep changes focused and include a brief explanation and validation results in your pull request.
+Use Node.js 24 LTS (the CI version). Run `npm run dev`, `npm test`, and `npm run build`. There are no packages to install. Keep changes focused and record relevant validation results.
 
 ## Adding project briefs
 

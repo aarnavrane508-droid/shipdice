@@ -16,6 +16,12 @@
 
 ---
 
+## Live website
+
+**[Use ShipDice → shipdice.pages.dev](https://shipdice.pages.dev/)**
+
+Hosted on Cloudflare Pages. Updates pushed by the owner to `main` automatically build and deploy using `npm run build`, with `dist/` as the published directory.
+
 ## From “what should I build?” to a project brief
 
 ShipDice gives you a project and 3–5 concrete objectives. You choose the architecture, tools, and implementation. Set your domain, skill level, and scope; spin the dial; save a brief or take it straight to your editor.
@@ -69,6 +75,7 @@ Deploy **only `dist/`**, using `npm run build` as the build command. Assets use 
 
 | Host | Included configuration |
 | --- | --- |
+| Cloudflare Pages (live) | GitHub `main`, `npm run build`, output `dist/`, security headers from `dist/_headers` |
 | Vercel | `vercel.json`: build/output settings and security response headers |
 | Netlify | `netlify.toml` plus generated `dist/_headers` |
 | Other static hosts | Serve `dist/` over HTTPS and apply equivalent response headers |
@@ -102,7 +109,7 @@ test/           Node.js tests and seeded simulations
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) for brief quality, local checks, and interface expectations. Preserve stable idea IDs, write measurable objectives, and keep the path from choosing to building short.
+ShipDice is maintained exclusively by [@aarnavrane508-droid](https://github.com/aarnavrane508-droid). External code contributions are not accepted. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the maintenance policy. Security reports remain welcome through the private reporting channel.
 
 **License:** no open-source license has been selected. Public visibility does not grant a general reuse license. Quoted historical excerpts retain their linked attribution and translation metadata.
 
