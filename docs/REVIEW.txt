@@ -1,8 +1,8 @@
-SHIPDICE — DESIGN REVIEW / 8 DECEMBER 2026
+SHIPDICE — DESIGN REVIEW / 9 DECEMBER 2026
 
 OPEN THE WEBSITE
 Extract the ZIP, then double-click ShipDice.html in a desktop browser.
-The complete website, styles, code, and 144 project briefs are embedded.
+The complete website, styles, code, and 198 project briefs are embedded.
 No installation, API key, or internet connection is needed to explore it.
 Quote attribution links require internet access.
 
@@ -30,7 +30,7 @@ FEEDBACK TO DISCUSS
 
 REVIEW LIMITATIONS
 This is a prototype snapshot, not a public deployment.
-144 ideas cover 24 domains, including 108 technical briefs. All skill/size combinations in the 12 new technical domains are covered. Some original general-interest combinations still have no matches.
+198 ideas cover 30 domains, including 108 technical briefs and 54 practical startup/hackathon concepts. All skill/size combinations in the 12 new technical domains are covered. Some original general-interest combinations still have no matches.
 Local-file storage and clipboard support vary by browser. Copy actions have
 manual fallbacks. Share this file or ZIP, not its file:// address.
 Profiles and saved ideas from the developer's browser are not included.

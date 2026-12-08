@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/aarnavrane508-droid/shipdice/actions/workflows/ci.yml"><img src="https://github.com/aarnavrane508-droid/shipdice/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
-  &nbsp;144 project briefs · 24 domains · Zero runtime dependencies
+  &nbsp;198 project briefs · 30 domains · Zero runtime dependencies
 </p>
 
 ---
@@ -21,12 +21,15 @@
 ShipDice gives you a project and 3–5 concrete objectives. You choose the architecture, tools, and implementation. Set your domain, skill level, and scope; spin the dial; save a brief or take it straight to your editor.
 
 - **Technical depth:** 108 engineering briefs spanning systems, databases, distributed systems, networking, security, compilers, infrastructure, data, ML, web, mobile, and graphics.
+- **Practical products:** 54 startup and hackathon concepts for local businesses, circular economies, accessibility, public services, livelihoods, and community logistics. Each names a real user group and scopes an achievable pilot; these are original concepts, not validated startup opportunities.
 - **Room for creativity:** 36 additional briefs across everyday domains. No generated filler or mandatory stack.
 - **Focused discovery:** exact filters, explicit empty states, and a selection cycle that avoids repeats until the matching pool is exhausted.
 - **Local by design:** optional preferences and saved ideas stay in your browser. No account, analytics, or AI API key.
 - **Considered interface:** dark grayscale surfaces, Stone controls, a rotating selector, keyboard navigation, reduced motion, and sourced Stoic quotes.
 
 Every new engineering domain covers all nine skill-level/size combinations. Scope and difficulty are independent: a small project can still investigate a hard technical problem.
+
+The six practical-product domains also cover every skill/size combination. Start with one shop, campus, or community partner, test whether the workflow helps, and expand from evidence.
 
 ## Run locally
 
@@ -58,6 +61,7 @@ The standalone review is generated at `review/ShipDice-review/ShipDice.html`. Se
 | Compilers & infrastructure | Optimizing bytecode compiler, incremental build compiler, desired-state controller |
 | ML & graphics | Tiny autodiff engine, similarity search benchmark, software rasterizer |
 | Web & mobile | Collaborative editor, offline inventory client, resumable media transfer |
+| Startup & hackathon products | Repair Status Link, Surplus Pickup Window, Accessible Venue Guide, Local Apprenticeship Board, Community Tool Library |
 
 ## Deploy
 
@@ -81,7 +85,7 @@ These measures reduce risk; they are not a claim that the site is unhackable. [R
 
 ## Validation
 
-**31 automated tests** include 40,000 seeded selections across 400 filter combinations, 10,000 selections with changing filters, and 3,600 full-library selections. Checks cover catalog coverage, repetition, persistence failure, navigation, profile validation, dial geometry, traversal attempts, HTTP method/Host restrictions, and deployment header consistency.
+**33 automated tests** include 49,600 seeded selections across 496 filter combinations, 10,000 selections with changing filters, and 4,950 full-library selections. Checks cover catalog coverage, repetition, persistence failure, navigation, profile validation, dial geometry, traversal attempts, HTTP method/Host restrictions, and deployment header consistency.
 
 The 12 original general-interest domains still have 72 unfilled skill/size combinations. Empty results are shown honestly. Simulation verifies selection behavior, not whether every brief makes a strong portfolio project. Editorial feedback remains welcome.
 
@@ -101,3 +105,5 @@ test/           Node.js tests and seeded simulations
 Read [CONTRIBUTING.md](CONTRIBUTING.md) for brief quality, local checks, and interface expectations. Preserve stable idea IDs, write measurable objectives, and keep the path from choosing to building short.
 
 **License:** no open-source license has been selected. Public visibility does not grant a general reuse license. Quoted historical excerpts retain their linked attribution and translation metadata.
+
+made by @aarnavrane

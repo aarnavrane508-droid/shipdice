@@ -1979,5 +1979,779 @@
       "Avoid visible seams and handle interrupted chunk generation.",
       "Measure frame time and streaming stalls during fast movement."
     ]
+  },
+  {
+    "id": "repair-status-link",
+    "title": "Repair Status Link",
+    "description": "Help one neighborhood repair shop answer fewer status calls by giving customers a private job-status link.",
+    "domain": "Local business",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Record a repair job with an estimated completion date.",
+      "Let staff update status and explain delays.",
+      "Show customers only their own job through an unguessable link.",
+      "Let staff revoke access when a job is closed."
+    ]
+  },
+  {
+    "id": "home-baker-order-desk",
+    "title": "Home Baker Order Desk",
+    "description": "Help a home baker manage custom orders without losing requests across chat threads.",
+    "domain": "Local business",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Collect pickup dates, quantities, dietary notes, and customer requests.",
+      "Show confirmed orders against daily capacity.",
+      "Track quoted amounts and payment status without processing payments.",
+      "Export a daily production and pickup list."
+    ]
+  },
+  {
+    "id": "neighborhood-service-bookings",
+    "title": "Neighborhood Service Bookings",
+    "description": "Give one local service business a complete booking workflow before it needs a custom website.",
+    "domain": "Local business",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Publish services, prices, and available appointment slots.",
+      "Let customers request, reschedule, or cancel a booking.",
+      "Give staff a daily schedule with contact access restricted to authorized users.",
+      "Prevent double-booking and provide a manual confirmation path."
+    ]
+  },
+  {
+    "id": "late-invoice-follow-up",
+    "title": "Late Invoice Follow-up",
+    "description": "Help freelancers remember which clients need a payment reminder without sending awkward duplicate messages.",
+    "domain": "Local business",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Import invoices and reconcile partial payments.",
+      "Show overdue amounts and the last follow-up date.",
+      "Draft reminders for the freelancer to review and send.",
+      "Keep an activity history and stop reminders after settlement."
+    ]
+  },
+  {
+    "id": "shared-kitchen-slots",
+    "title": "Shared Kitchen Slots",
+    "description": "Help a community kitchen rent unused preparation time to small food businesses.",
+    "domain": "Local business",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "List equipment, permitted usage periods, and cleaning buffers.",
+      "Accept booking requests subject to resource availability.",
+      "Handle cancellations and waitlists without overlapping reservations.",
+      "Produce an operator schedule and record handover issues."
+    ]
+  },
+  {
+    "id": "local-supplier-order-hub",
+    "title": "Local Supplier Order Hub",
+    "description": "Help a small group of shops consolidate orders from neighborhood wholesalers.",
+    "domain": "Local business",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Maintain supplier catalogs with price validity dates and minimum quantities.",
+      "Collect shop orders and group compatible purchases.",
+      "Let suppliers confirm availability and propose substitutions.",
+      "Track fulfillment discrepancies and export settlement records.",
+      "Pilot the workflow with a small fixed group before adding public discovery."
+    ]
+  },
+  {
+    "id": "appointment-gap-filler",
+    "title": "Appointment Gap Filler",
+    "description": "Help a salon fill a cancelled slot from customers who opted into a waitlist.",
+    "domain": "Local business",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Rank eligible customers by service duration, availability, and a declared fairness rule.",
+      "Offer a time-limited reservation and prevent two acceptances winning the same slot.",
+      "Expire unaccepted offers and move to the next eligible customer.",
+      "Compare filled slots and customer wait times in replayed cancellation scenarios."
+    ]
+  },
+  {
+    "id": "repair-quote-marketplace",
+    "title": "Repair Quote Marketplace",
+    "description": "Help residents compare repair options from a small verified group of local workshops.",
+    "domain": "Local business",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Accept a structured repair request with optional photos.",
+      "Let workshops quote price ranges, turnaround, and warranty terms.",
+      "Keep customer contact details hidden until the customer chooses a shop.",
+      "Support clarification, quote expiry, and disputed job status.",
+      "Measure request-to-quote time during a controlled pilot."
+    ]
+  },
+  {
+    "id": "cooperative-retail-stock-network",
+    "title": "Cooperative Retail Stock Network",
+    "description": "Help independent shops reduce stockouts by sourcing spare inventory from participating nearby stores.",
+    "domain": "Local business",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Track shareable inventory with freshness timestamps and owner approval.",
+      "Match requests with available quantities while respecting reserved stock.",
+      "Coordinate transfers and reconcile receipts without negative inventory.",
+      "Handle concurrent claims, cancellations, and stale availability.",
+      "Provide a pilot dashboard for fulfilled requests and avoided stockouts."
+    ]
+  },
+  {
+    "id": "refill-finder",
+    "title": "Refill Finder",
+    "description": "Help residents find verified places to refill containers within one neighborhood.",
+    "domain": "Climate and circular economy",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "List refill categories, opening times, and access instructions.",
+      "Let visitors suggest corrections and mark when a listing was checked.",
+      "Filter by item type and show an accessible list alongside any map."
+    ]
+  },
+  {
+    "id": "apartment-reuse-shelf",
+    "title": "Apartment Reuse Shelf",
+    "description": "Help residents give usable household items to neighbors before throwing them away.",
+    "domain": "Climate and circular economy",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Post an item with condition, pickup window, and approximate location.",
+      "Reserve items and release reservations that expire.",
+      "Hide exact pickup details until both parties agree.",
+      "Track completed handovers and remove stale listings."
+    ]
+  },
+  {
+    "id": "repair-cafe-organizer",
+    "title": "Repair Cafe Organizer",
+    "description": "Help volunteers run recurring repair events with less coordination overhead.",
+    "domain": "Climate and circular economy",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Collect repair requests and match them to event dates.",
+      "Track volunteer skills, workstations, and basic parts availability.",
+      "Record inspection outcomes and unresolved issues without promising a successful repair.",
+      "Publish anonymized counts of items repaired and returned.",
+      "Provide a printable event-day queue."
+    ]
+  },
+  {
+    "id": "surplus-pickup-window",
+    "title": "Surplus Pickup Window",
+    "description": "Help a campus cafe advertise discounted surplus portions for a short collection window.",
+    "domain": "Climate and circular economy",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Publish item counts, prices, collection times, and ingredient notes supplied by staff.",
+      "Reserve portions atomically so demand cannot exceed stock.",
+      "Expire abandoned reservations and record completed pickups.",
+      "Show portions collected without inventing environmental impact estimates."
+    ]
+  },
+  {
+    "id": "building-energy-action-board",
+    "title": "Building Energy Action Board",
+    "description": "Help one apartment association turn utility readings into trackable efficiency actions.",
+    "domain": "Climate and circular economy",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Import meter readings and flag missing or inconsistent intervals.",
+      "Compare usage with occupancy or weather notes supplied by residents.",
+      "Assign actions such as timer adjustments and track completion.",
+      "Compare before-and-after usage with uncertainty clearly explained."
+    ]
+  },
+  {
+    "id": "construction-materials-exchange",
+    "title": "Construction Materials Exchange",
+    "description": "Help small builders find reusable surplus materials from nearby renovation sites.",
+    "domain": "Climate and circular economy",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "List dimensions, condition, quantity, pickup requirements, and availability dates.",
+      "Search by compatible material specifications.",
+      "Support partial reservations and confirm quantities at collection.",
+      "Keep a transaction history and handle no-shows or changed quantities.",
+      "Report reused quantities using declared units rather than speculative carbon savings."
+    ]
+  },
+  {
+    "id": "fair-surplus-allocation",
+    "title": "Fair Surplus Allocation",
+    "description": "Help a food-sharing organizer distribute a limited donation among approved collection partners.",
+    "domain": "Climate and circular economy",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Accept partner requests, pickup availability, and donor-provided collection deadlines.",
+      "Produce allocations under explicit capacity and fairness constraints.",
+      "Explain unfilled requests and allow an organizer to override with a reason.",
+      "Compare allocation outcomes on realistic synthetic demand scenarios."
+    ]
+  },
+  {
+    "id": "reusable-container-return-loop",
+    "title": "Reusable Container Return Loop",
+    "description": "Help a small network of cafes track shared reusable containers and deposits.",
+    "domain": "Climate and circular economy",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Issue container identifiers and record checkout, return, and cleaning status.",
+      "Record deposit balances without directly processing money.",
+      "Reconcile duplicate scans and disconnected staff devices.",
+      "Detect overdue containers and explain inventory discrepancies.",
+      "Measure return rates and turnaround in a small pilot."
+    ]
+  },
+  {
+    "id": "neighborhood-collection-coordinator",
+    "title": "Neighborhood Collection Coordinator",
+    "description": "Help a recycling cooperative combine pickup requests into feasible collection runs.",
+    "domain": "Climate and circular economy",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Accept material types, estimated volume, access restrictions, and pickup windows.",
+      "Plan runs subject to vehicle capacity and worker availability.",
+      "Replan cancellations without losing confirmed commitments.",
+      "Let staff record rejected materials and actual collected quantities offline.",
+      "Compare travel distance and completed pickups against a simple baseline."
+    ]
+  },
+  {
+    "id": "quiet-hours-directory",
+    "title": "Quiet Hours Directory",
+    "description": "Help people find lower-stimulation visiting hours at venues in one town.",
+    "domain": "Accessibility and inclusion",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "List venue-reported quiet hours and available accommodations.",
+      "Filter by lighting, noise, seating, and booking requirements.",
+      "Show verification dates and let visitors report outdated information.",
+      "Keep descriptions factual rather than assigning universal accessibility scores."
+    ]
+  },
+  {
+    "id": "event-access-checklist",
+    "title": "Event Access Checklist",
+    "description": "Help a student organizer turn accessibility requests into concrete event preparations.",
+    "domain": "Accessibility and inclusion",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Create an event checklist covering arrival, seating, communication, and facilities.",
+      "Let attendees submit optional accommodation requests privately.",
+      "Assign preparation tasks and track confirmation.",
+      "Publish an accessible event-information page without exposing individual requests."
+    ]
+  },
+  {
+    "id": "accessible-venue-guide",
+    "title": "Accessible Venue Guide",
+    "description": "Help visitors choose venues based on the specific access features they need.",
+    "domain": "Accessibility and inclusion",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Record entrances, step-free paths, toilets, seating, and available assistance.",
+      "Allow feature-level filtering without reducing accessibility to one score.",
+      "Collect dated corrections with a moderation workflow.",
+      "Show unknown information explicitly.",
+      "Provide a keyboard-usable mobile interface and printable venue details."
+    ]
+  },
+  {
+    "id": "readable-document-check",
+    "title": "Readable Document Check",
+    "description": "Help a small nonprofit catch common accessibility problems before sharing a document.",
+    "domain": "Accessibility and inclusion",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Accept a supported document format and list missing headings, labels, or image descriptions.",
+      "Point each finding to the relevant content location.",
+      "Let authors mark reviewed issues and export an actionable checklist.",
+      "State which accessibility properties the tool cannot evaluate automatically."
+    ]
+  },
+  {
+    "id": "community-caption-desk",
+    "title": "Community Caption Desk",
+    "description": "Help a community organization prepare corrected captions for its own recorded talks.",
+    "domain": "Accessibility and inclusion",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Import media references and timestamped transcript text.",
+      "Edit caption timing and text with keyboard controls.",
+      "Flag overlapping captions and long unreadable segments.",
+      "Export a standard caption file and track reviewer approval."
+    ]
+  },
+  {
+    "id": "accommodation-request-workspace",
+    "title": "Accommodation Request Workspace",
+    "description": "Help a volunteer-run conference manage attendee accommodations without circulating private spreadsheets.",
+    "domain": "Accessibility and inclusion",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Collect only information needed to fulfill a request.",
+      "Restrict individual requests to designated organizers.",
+      "Track clarification, fulfillment, and attendee confirmation.",
+      "Apply retention limits and support deletion after the event.",
+      "Publish aggregate preparation needs without identifying attendees."
+    ]
+  },
+  {
+    "id": "accessible-timetable-matcher",
+    "title": "Accessible Timetable Matcher",
+    "description": "Help a campus accessibility coordinator find feasible class transitions for a student-selected set of access needs.",
+    "domain": "Accessibility and inclusion",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Model travel time between rooms and user-selected transition buffers.",
+      "Find timetable conflicts using those constraints.",
+      "Offer alternative schedules and explain unmet constraints.",
+      "Test disconnected routes and unknown building information without guaranteeing physical access."
+    ]
+  },
+  {
+    "id": "multilingual-service-navigator",
+    "title": "Multilingual Service Navigator",
+    "description": "Help newcomers follow a verified local service process in their preferred language.",
+    "domain": "Accessibility and inclusion",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Represent a bounded set of service steps with reviewed translations.",
+      "Keep language versions linked to the same source revision.",
+      "Offer accessible step-by-step navigation and printable summaries.",
+      "Flag outdated translations and route corrections to a reviewer.",
+      "Show source and verification dates instead of giving legal eligibility advice."
+    ]
+  },
+  {
+    "id": "shared-accessibility-map",
+    "title": "Shared Accessibility Map",
+    "description": "Help a campus maintain a current, collaborative record of access barriers and temporary outages.",
+    "domain": "Accessibility and inclusion",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Collect structured reports with location precision chosen by the reporter.",
+      "Reconcile duplicate and conflicting reports while preserving evidence history.",
+      "Require moderation before publishing sensitive details.",
+      "Support offline submissions and expire unverified temporary conditions.",
+      "Provide feature-specific route exploration with uncertainty and closure warnings."
+    ]
+  },
+  {
+    "id": "community-notice-digest",
+    "title": "Community Notice Digest",
+    "description": "Help residents find current notices from a small set of local organizations.",
+    "domain": "Civic and public services",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Publish categorized notices with source links and expiry dates.",
+      "Filter by neighborhood and topic.",
+      "Archive outdated notices and show the last verification date."
+    ]
+  },
+  {
+    "id": "civic-issue-tracker",
+    "title": "Civic Issue Tracker",
+    "description": "Help a residents association organize maintenance reports before submitting them to the responsible service.",
+    "domain": "Civic and public services",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Collect issue type, approximate location, and optional evidence.",
+      "Group likely duplicates for a moderator to review.",
+      "Track submission references, follow-ups, and resolution evidence.",
+      "Redact personal details from the public view."
+    ]
+  },
+  {
+    "id": "community-facility-booking",
+    "title": "Community Facility Booking",
+    "description": "Help a town library or community center manage shared rooms and equipment.",
+    "domain": "Civic and public services",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Publish availability and resource-specific booking rules.",
+      "Accept requests and prevent overlapping approved bookings.",
+      "Support cancellations, recurring requests, and staff overrides.",
+      "Produce a public schedule with private booking details removed."
+    ]
+  },
+  {
+    "id": "form-readiness-checklist",
+    "title": "Form Readiness Checklist",
+    "description": "Help applicants organize the documents needed for one clearly defined public-service process.",
+    "domain": "Civic and public services",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Turn an authoritative published checklist into versioned steps with source links.",
+      "Track completion without uploading identity documents.",
+      "Show what is missing and export a local checklist.",
+      "Flag outdated source information and avoid deciding eligibility."
+    ]
+  },
+  {
+    "id": "public-works-progress-board",
+    "title": "Public Works Progress Board",
+    "description": "Help residents understand the status of a small set of local construction or maintenance projects.",
+    "domain": "Civic and public services",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Import milestones, budgets, and updates from a documented public source.",
+      "Show planned versus reported progress with update dates.",
+      "Preserve revisions and explain missing information.",
+      "Let residents subscribe to a local digest or export updates without collecting unnecessary personal data."
+    ]
+  },
+  {
+    "id": "participatory-budget-sandbox",
+    "title": "Participatory Budget Sandbox",
+    "description": "Help a school or neighborhood association run a transparent small-budget proposal process.",
+    "domain": "Civic and public services",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Collect proposals with cost breakdowns and review status.",
+      "Support a documented voting method and participation rules.",
+      "Show which proposal sets fit the available budget.",
+      "Publish aggregate results and an auditable decision record.",
+      "Separate the demo from official elections or government decision systems."
+    ]
+  },
+  {
+    "id": "meeting-agenda-prioritizer",
+    "title": "Meeting Agenda Prioritizer",
+    "description": "Help a neighborhood committee fit resident-submitted topics into a limited meeting agenda.",
+    "domain": "Civic and public services",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Model topic duration, urgency, dependencies, and submission age.",
+      "Produce a feasible agenda under a transparent priority rule.",
+      "Explain omitted topics and retain them for the next meeting.",
+      "Compare participation coverage and waiting time across repeated meetings."
+    ]
+  },
+  {
+    "id": "service-queue-transparency",
+    "title": "Service Queue Transparency",
+    "description": "Help a small public-facing office provide useful wait information without exposing who is in line.",
+    "domain": "Civic and public services",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Issue anonymous queue references and record service stages.",
+      "Estimate wait ranges from recent service times with uncertainty.",
+      "Handle appointments, walk-ins, and missed turns under published rules.",
+      "Prevent duplicate service claims across staff terminals.",
+      "Provide an accessible display and a non-smartphone fallback."
+    ]
+  },
+  {
+    "id": "open-spending-explorer",
+    "title": "Open Spending Explorer",
+    "description": "Help a civic group make a municipality’s published spending records understandable.",
+    "domain": "Civic and public services",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Import documented datasets and reconcile vendor and category identifiers.",
+      "Link aggregates back to their original records.",
+      "Detect data inconsistencies without labeling them as proof of wrongdoing.",
+      "Track source revisions and make analytical queries reproducible.",
+      "Provide accessible comparisons and downloadable evidence tables."
+    ]
+  },
+  {
+    "id": "scholarship-deadline-desk",
+    "title": "Scholarship Deadline Desk",
+    "description": "Help students track scholarships they have independently identified as relevant.",
+    "domain": "Learning and livelihoods",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Record source links, deadlines, and required application materials.",
+      "Show upcoming tasks and completion status.",
+      "Export reminders without storing identity documents.",
+      "Mark expired or unverified listings clearly."
+    ]
+  },
+  {
+    "id": "study-resource-lending",
+    "title": "Study Resource Lending",
+    "description": "Help a student club lend textbooks, calculators, and lab equipment affordably.",
+    "domain": "Learning and livelihoods",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Catalog items with condition and lending rules.",
+      "Manage reservations, loans, and return dates.",
+      "Track damage or missing items with staff review.",
+      "Show availability without publishing borrowers’ contact information."
+    ]
+  },
+  {
+    "id": "workshop-registration-desk",
+    "title": "Workshop Registration Desk",
+    "description": "Help a local trainer run affordable skills workshops with reliable attendance records.",
+    "domain": "Learning and livelihoods",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Publish sessions, prerequisites, capacity, and accessibility details.",
+      "Manage registration, cancellations, and waitlists.",
+      "Track attendance and share optional practice resources.",
+      "Export organizer reports with attendee information restricted."
+    ]
+  },
+  {
+    "id": "portfolio-evidence-builder",
+    "title": "Portfolio Evidence Builder",
+    "description": "Help learners explain what they actually built when applying for their first technical role.",
+    "domain": "Learning and livelihoods",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Turn a project into a structured record of problem, decisions, evidence, and outcomes.",
+      "Attach repository and demo links with user-written context.",
+      "Export a concise portfolio page.",
+      "Distinguish measured results from estimates and avoid inventing achievements."
+    ]
+  },
+  {
+    "id": "peer-practice-exchange",
+    "title": "Peer Practice Exchange",
+    "description": "Help a college club pair members for interview practice without relying on an organizer’s spreadsheet.",
+    "domain": "Learning and livelihoods",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Collect topic preferences, experience level, and availability.",
+      "Suggest pairs and confirm a shared session slot.",
+      "Record opt-in feedback and reschedule missed sessions.",
+      "Avoid repeatedly pairing the same people when alternatives exist."
+    ]
+  },
+  {
+    "id": "local-apprenticeship-board",
+    "title": "Local Apprenticeship Board",
+    "description": "Help small workshops and entry-level applicants discover structured training opportunities.",
+    "domain": "Learning and livelihoods",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Publish opportunities with tasks, hours, compensation information, and learning expectations.",
+      "Let applicants express interest without exposing their contact details publicly.",
+      "Give moderators a way to review misleading listings.",
+      "Track employer responses and listing freshness.",
+      "Scope the first release to one institution or community partner."
+    ]
+  },
+  {
+    "id": "fair-mentor-office-hours",
+    "title": "Fair Mentor Office Hours",
+    "description": "Help a volunteer mentor allocate limited appointments across learners fairly.",
+    "domain": "Learning and livelihoods",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Accept learner requests and mentor availability.",
+      "Assign slots under declared limits and preference rules.",
+      "Explain unmatched requests and allow reviewed overrides.",
+      "Evaluate waiting time and repeat access using synthetic requests."
+    ]
+  },
+  {
+    "id": "project-partner-finder",
+    "title": "Project Partner Finder",
+    "description": "Help hackathon participants find teammates with complementary interests and availability.",
+    "domain": "Learning and livelihoods",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Collect project interests, skills offered, and time commitments.",
+      "Suggest teams under size and availability constraints.",
+      "Explain suggestions without treating skill tags as verified ability.",
+      "Support invitations, declines, and team changes.",
+      "Keep direct contact details private until both participants agree."
+    ]
+  },
+  {
+    "id": "community-learning-cohorts",
+    "title": "Community Learning Cohorts",
+    "description": "Help a nonprofit coordinate small skill-building cohorts around real community projects.",
+    "domain": "Learning and livelihoods",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Organize learners, mentors, project briefs, and weekly milestones.",
+      "Match participants to cohorts with capacity and scheduling constraints.",
+      "Track submitted work and human-reviewed feedback.",
+      "Provide role-based access and consent-based progress sharing.",
+      "Measure participation and completion without claiming employment outcomes."
+    ]
+  },
+  {
+    "id": "donation-needs-board",
+    "title": "Donation Needs Board",
+    "description": "Help one community organization receive items it actually needs instead of unusable donations.",
+    "domain": "Community logistics",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Publish requested items with quantity, condition, and delivery instructions.",
+      "Let donors pledge quantities and mark delivery completion.",
+      "Expire stale pledges and show remaining needs."
+    ]
+  },
+  {
+    "id": "volunteer-shift-desk",
+    "title": "Volunteer Shift Desk",
+    "description": "Help a small nonprofit fill routine shifts and handle last-minute cancellations.",
+    "domain": "Community logistics",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Publish shifts with tasks, capacity, and access requirements.",
+      "Let volunteers sign up and withdraw.",
+      "Offer open slots to a waitlist with organizer confirmation.",
+      "Export a contact-restricted coordinator roster."
+    ]
+  },
+  {
+    "id": "campus-lost-and-found",
+    "title": "Campus Lost and Found",
+    "description": "Help campus staff return lost belongings without publishing details that enable false claims.",
+    "domain": "Community logistics",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Record found items with a limited public description.",
+      "Collect private ownership evidence through a claim workflow.",
+      "Let authorized staff approve handovers and retain an audit trail.",
+      "Expire old listings and avoid exposing IDs or contact details in images."
+    ]
+  },
+  {
+    "id": "donation-pickup-planner",
+    "title": "Donation Pickup Planner",
+    "description": "Help a charity group combine a few donor pickups into a practical volunteer trip.",
+    "domain": "Community logistics",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Record pickup windows, approximate locations, and item volumes.",
+      "Propose an ordered route that respects vehicle capacity.",
+      "Explain requests that cannot fit the trip.",
+      "Let a coordinator revise the plan and export driver instructions."
+    ]
+  },
+  {
+    "id": "community-tool-library",
+    "title": "Community Tool Library",
+    "description": "Help a neighborhood share infrequently used tools with clear responsibility for returns.",
+    "domain": "Community logistics",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Track items, maintenance status, reservations, and lending eligibility.",
+      "Prevent conflicting loans and reserve time for inspections.",
+      "Record condition at pickup and return.",
+      "Manage overdue items through staff-reviewed follow-up.",
+      "Keep borrower information out of public availability pages."
+    ]
+  },
+  {
+    "id": "mutual-aid-request-desk",
+    "title": "Mutual Aid Request Desk",
+    "description": "Help an established volunteer group coordinate everyday requests such as errands and household deliveries.",
+    "domain": "Community logistics",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Collect requests with urgency, time window, and only essential personal information.",
+      "Let coordinators assign approved volunteers and track progress.",
+      "Reveal delivery details only to the assigned volunteer.",
+      "Support cancellation, escalation to a coordinator, and data deletion.",
+      "State that the prototype is not an emergency response service."
+    ]
+  },
+  {
+    "id": "volunteer-coverage-optimizer",
+    "title": "Volunteer Coverage Optimizer",
+    "description": "Help an event organizer cover essential roles without overloading a few volunteers.",
+    "domain": "Community logistics",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Model skills, availability, maximum hours, and required role coverage.",
+      "Produce a feasible assignment with a declared fairness objective.",
+      "Explain unfilled roles and conflicting constraints.",
+      "Recompute after cancellations while minimizing changes to confirmed shifts."
+    ]
+  },
+  {
+    "id": "shared-delivery-windows",
+    "title": "Shared Delivery Windows",
+    "description": "Help neighboring small producers combine deliveries to the same apartment buildings.",
+    "domain": "Community logistics",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Group confirmed orders by delivery window and approximate destination.",
+      "Assign batches within driver capacity and customer time constraints.",
+      "Keep customer details visible only to the assigned producer and driver.",
+      "Handle partial delivery, rescheduling, and proof-of-handover disputes.",
+      "Compare completed stops and travel estimates with separate deliveries."
+    ]
+  },
+  {
+    "id": "community-resource-dispatch",
+    "title": "Community Resource Dispatch",
+    "description": "Help a trusted local network coordinate routine equipment and supply requests across partner organizations.",
+    "domain": "Community logistics",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Track partner inventories, requests, and reserved quantities with freshness timestamps.",
+      "Match requests to providers under distance, timing, and access constraints.",
+      "Coordinate multi-party handovers and reconcile partial fulfillment.",
+      "Recover from disconnected clients without double-allocating stock.",
+      "Show unmet demand and audit decisions during a small supervised pilot."
+    ]
   }
 ]

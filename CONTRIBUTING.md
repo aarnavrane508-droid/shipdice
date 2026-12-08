@@ -12,6 +12,8 @@ Edit `data/ideas.json`. Use a unique kebab-case ID, a clear title and problem st
 
 Size means scope; skill means conceptual difficulty. A small advanced project can investigate one hard invariant. Avoid near-duplicate briefs, prescribed stacks, paid-service requirements, and unsupported promises. Preserve stable IDs so saved ideas continue to work. `scripts/expand-catalog.js` contains the authored technical seed expansion and only appends IDs that are missing; it does not overwrite existing editorial changes.
 
+`scripts/expand-impact-catalog.js` contains the practical-product expansion with the same append-only behavior. For these briefs, name the intended user and a bounded first release. Include real workflow needs such as stale information, cancellations, access control, or conflicting requests. Do not imply validated demand, guaranteed social impact, or regulatory readiness.
+
 ## Interface and security
 
 Keep the grayscale/Stone visual direction and small amber quote treatment. Respect keyboard navigation, reduced motion, and mobile layouts. Render content as text; do not introduce HTML injection sinks or third-party scripts without a reviewed need. If headers change, update `scripts/security-headers.js`, run `node scripts/configure-hosting.js`, and keep the HTML meta policy consistent.

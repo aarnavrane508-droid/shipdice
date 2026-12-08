@@ -2,7 +2,7 @@
   "name": "shipdice",
   "version": "0.1.0",
   "private": true,
-  "description": "A browser-local project idea instrument for builders. 144 briefs, 24 domains, no sign-up.",
+  "description": "A browser-local project idea instrument for builders. 198 briefs, 30 domains, no sign-up.",
   "engines": { "node": ">=22" },
   "type": "module",
   "scripts": {
