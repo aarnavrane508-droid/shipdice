@@ -1,0 +1,1983 @@
+[
+  {
+    "id": "study-sprint",
+    "title": "Study Sprint",
+    "description": "Help learners turn a study goal into focused sessions.",
+    "domain": "Education",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Let learners set a study goal.",
+      "Record completed sessions against that goal.",
+      "Show progress and remaining work."
+    ]
+  },
+  {
+    "id": "peer-exchange",
+    "title": "Peer Exchange",
+    "description": "Help students exchange explanations of topics they know and topics they struggle with.",
+    "domain": "Education",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Let students offer and request topic help.",
+      "Match requests with relevant offers.",
+      "Track whether an exchange resolved the question."
+    ]
+  },
+  {
+    "id": "learning-map",
+    "title": "Learning Map",
+    "description": "Help self-directed learners navigate prerequisites across a subject.",
+    "domain": "Education",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Represent topics and their prerequisite relationships.",
+      "Suggest learning paths from existing knowledge to a target topic.",
+      "Detect conflicting prerequisites and explain blocked paths.",
+      "Adapt paths as learners mark topics complete."
+    ]
+  },
+  {
+    "id": "subscription-radar",
+    "title": "Subscription Radar",
+    "description": "Help people understand recurring subscription spending.",
+    "domain": "Personal finance",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Record subscriptions and renewal dates.",
+      "Compare monthly and annual spending.",
+      "Identify subscriptions the user no longer needs."
+    ]
+  },
+  {
+    "id": "shared-tab",
+    "title": "Shared Tab",
+    "description": "Help groups settle expenses from shared trips or activities.",
+    "domain": "Personal finance",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Record who paid and who participated in each expense.",
+      "Support unequal expense splits.",
+      "Show outstanding balances and record settlements."
+    ]
+  },
+  {
+    "id": "settlement-puzzle",
+    "title": "Settlement Puzzle",
+    "description": "Find efficient ways for a group to settle a network of shared debts.",
+    "domain": "Personal finance",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Accept a set of balances that sum to zero.",
+      "Find a settlement plan with few transfers.",
+      "Compare the plan with a simple baseline and explain its limitations."
+    ]
+  },
+  {
+    "id": "break-buddy",
+    "title": "Break Buddy",
+    "description": "Help desk workers make room for breaks they choose.",
+    "domain": "Wellbeing",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Let users define break activities and intervals.",
+      "Offer reminders while the tool is active.",
+      "Let users pause reminders and review completed breaks."
+    ]
+  },
+  {
+    "id": "energy-journal",
+    "title": "Energy Journal",
+    "description": "Help people reflect on how their routines relate to their self-reported energy.",
+    "domain": "Wellbeing",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Record energy levels alongside daily activities.",
+      "Show patterns across days without claiming medical conclusions.",
+      "Let users export or delete their entries."
+    ]
+  },
+  {
+    "id": "accessible-routes",
+    "title": "Accessible Routes",
+    "description": "Help people compare routes using their own mobility and accessibility preferences.",
+    "domain": "Wellbeing",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Represent routes with obstacles and accessibility attributes.",
+      "Find routes that satisfy user-selected constraints.",
+      "Explain trade-offs when no route satisfies every preference.",
+      "Track uncertainty and freshness of route reports."
+    ]
+  },
+  {
+    "id": "decision-log",
+    "title": "Decision Log",
+    "description": "Help people remember why they made a decision.",
+    "domain": "Productivity",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Record decisions, alternatives, and reasoning.",
+      "Set dates to revisit decisions.",
+      "Capture outcomes alongside original expectations."
+    ]
+  },
+  {
+    "id": "meeting-to-action",
+    "title": "Meeting to Action",
+    "description": "Help small teams keep track of commitments made in meetings.",
+    "domain": "Productivity",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Capture action items with owners and due dates.",
+      "Group commitments by meeting and project.",
+      "Surface overdue work and record completion."
+    ]
+  },
+  {
+    "id": "constraint-planner",
+    "title": "Constraint Planner",
+    "description": "Help teams create feasible schedules when tasks compete for limited resources.",
+    "domain": "Productivity",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Represent dependencies, durations, and resource availability.",
+      "Produce schedules that respect these constraints.",
+      "Explain why conflicting plans cannot be scheduled.",
+      "Compare the impact of changing a deadline or resource."
+    ]
+  },
+  {
+    "id": "watch-jar",
+    "title": "Watch Jar",
+    "description": "Help a household choose something from its watchlist.",
+    "domain": "Entertainment",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Collect titles with mood and runtime tags.",
+      "Pick a title that matches the current preferences.",
+      "Track watched titles to avoid unwanted repeats."
+    ]
+  },
+  {
+    "id": "story-branches",
+    "title": "Story Branches",
+    "description": "Let writers create and play through branching stories.",
+    "domain": "Entertainment",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Create scenes connected by reader choices.",
+      "Let readers play through a story.",
+      "Help writers locate unreachable scenes and unfinished branches."
+    ]
+  },
+  {
+    "id": "puzzle-forge",
+    "title": "Puzzle Forge",
+    "description": "Create logic puzzles whose solutions can be verified.",
+    "domain": "Entertainment",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Generate puzzles under a defined set of rules.",
+      "Verify that each puzzle has exactly one solution.",
+      "Offer hints that reveal a useful next step without revealing the answer."
+    ]
+  },
+  {
+    "id": "borrow-board",
+    "title": "BorrowBoard",
+    "description": "Help a club keep track of equipment shared among members.",
+    "domain": "Community",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Maintain a catalog of shared equipment.",
+      "Record who borrowed an item and when it is due.",
+      "Show availability and overdue returns."
+    ]
+  },
+  {
+    "id": "volunteer-match",
+    "title": "Volunteer Match",
+    "description": "Help local organizers fill volunteer roles suited to people's availability.",
+    "domain": "Community",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Publish opportunities with required skills and time slots.",
+      "Let volunteers express interest and availability.",
+      "Help organizers assign roles and manage cancellations.",
+      "Show which roles still need coverage."
+    ]
+  },
+  {
+    "id": "fair-allocation",
+    "title": "Fair Allocation",
+    "description": "Explore fair ways to distribute limited community resources among requests.",
+    "domain": "Community",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Accept requests with priorities and resource limits.",
+      "Compare allocations under different fairness rules.",
+      "Explain unmet requests and trade-offs for each allocation."
+    ]
+  },
+  {
+    "id": "pantry-first",
+    "title": "Pantry First",
+    "description": "Help home cooks use ingredients they already have.",
+    "domain": "Food",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Record pantry items and use-by dates.",
+      "Highlight ingredients that should be used soon.",
+      "Keep a list of meal ideas linked to ingredients."
+    ]
+  },
+  {
+    "id": "recipe-scale",
+    "title": "Recipe Scale",
+    "description": "Help cooks adjust recipes while keeping ingredient quantities understandable.",
+    "domain": "Food",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Record ingredient quantities and serving counts.",
+      "Scale quantities to a target number of servings.",
+      "Handle compatible units and clearly flag conversions that need more information."
+    ]
+  },
+  {
+    "id": "food-rescue",
+    "title": "Food Rescue Dispatch",
+    "description": "Help organizers coordinate collection of surplus food before pickup windows close.",
+    "domain": "Food",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Track available donations, collection windows, and transport capacity.",
+      "Assign pickups to volunteers under time and capacity constraints.",
+      "Replan when donations or volunteers become unavailable.",
+      "Show unassigned donations and explain scheduling conflicts."
+    ]
+  },
+  {
+    "id": "packing-pocket",
+    "title": "Packing Pocket",
+    "description": "Help travelers build reusable packing lists.",
+    "domain": "Travel",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Create packing lists for different trip types.",
+      "Mark items as packed and reset a list for another trip.",
+      "Separate shared essentials from trip-specific items."
+    ]
+  },
+  {
+    "id": "trip-consensus",
+    "title": "Trip Consensus",
+    "description": "Help friends agree on an itinerary before traveling together.",
+    "domain": "Travel",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Collect activity suggestions and estimated costs.",
+      "Let participants rank their preferences.",
+      "Create a shared itinerary and expose budget disagreements."
+    ]
+  },
+  {
+    "id": "itinerary-fit",
+    "title": "Itinerary Fit",
+    "description": "Find feasible day plans from activities with opening hours and travel times.",
+    "domain": "Travel",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Accept activity durations, opening windows, and travel times.",
+      "Build itineraries that fit a user's available time.",
+      "Explain why omitted activities do not fit and compare alternatives."
+    ]
+  },
+  {
+    "id": "repair-diary",
+    "title": "Repair Diary",
+    "description": "Help people extend the life of things they own by remembering maintenance and repairs.",
+    "domain": "Sustainability",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Keep an inventory of items and their maintenance needs.",
+      "Record repair dates, costs, and notes.",
+      "Show upcoming maintenance and repair history."
+    ]
+  },
+  {
+    "id": "swap-shelf",
+    "title": "Swap Shelf",
+    "description": "Help a neighborhood exchange useful items that would otherwise go unused.",
+    "domain": "Sustainability",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "List available items with condition and collection details.",
+      "Manage claims and collection status.",
+      "Mark completed exchanges and handle abandoned claims."
+    ]
+  },
+  {
+    "id": "energy-sandbox",
+    "title": "Energy Sandbox",
+    "description": "Explore how household energy schedules change under different price and usage assumptions.",
+    "domain": "Sustainability",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Model appliance usage and time-dependent prices using sample data.",
+      "Compare schedules under comfort and capacity constraints.",
+      "Show how uncertainty changes estimated costs.",
+      "Explain the assumptions behind every estimate."
+    ]
+  },
+  {
+    "id": "snippet-shelf",
+    "title": "Snippet Shelf",
+    "description": "Help developers keep useful snippets easy to find.",
+    "domain": "Developer tools",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Save snippets with descriptions and language tags.",
+      "Find snippets by keyword or tag.",
+      "Copy and export saved snippets."
+    ]
+  },
+  {
+    "id": "fixture-studio",
+    "title": "Fixture Studio",
+    "description": "Help developers create consistent sample datasets for demos and testing.",
+    "domain": "Developer tools",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Define fields, types, and simple constraints.",
+      "Generate reproducible sample records.",
+      "Export data and explain invalid field configurations."
+    ]
+  },
+  {
+    "id": "dependency-lens",
+    "title": "Dependency Lens",
+    "description": "Help developers understand cycles and change impact in a dependency graph.",
+    "domain": "Developer tools",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Accept a graph of modules and dependencies.",
+      "Detect cycles and identify affected dependents.",
+      "Explain dependency paths behind the reported impact."
+    ]
+  },
+  {
+    "id": "practice-cards",
+    "title": "Practice Cards",
+    "description": "Help job seekers practice answering interview questions in their own words.",
+    "domain": "Careers",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Organize practice questions by topic.",
+      "Record answers and self-reflections.",
+      "Resurface questions the user wants to practice again."
+    ]
+  },
+  {
+    "id": "application-compass",
+    "title": "Application Compass",
+    "description": "Help job seekers see which application sources lead to interviews.",
+    "domain": "Careers",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Track applications, sources, and stage changes.",
+      "Compare response and interview rates by source.",
+      "Highlight applications awaiting follow-up."
+    ]
+  },
+  {
+    "id": "mentor-scheduler",
+    "title": "Mentor Scheduler",
+    "description": "Help a mentoring program match participants and arrange sessions.",
+    "domain": "Careers",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Capture mentoring goals, expertise, and availability.",
+      "Propose matches under capacity and preference constraints.",
+      "Explain unmatched participants and allow manual adjustments.",
+      "Handle scheduling changes without creating conflicts."
+    ]
+  },
+  {
+    "id": "collection-labels",
+    "title": "Collection Labels",
+    "description": "Help hobbyists document the objects they collect.",
+    "domain": "Arts and hobbies",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Catalog objects with photos, notes, and categories.",
+      "Search and filter the collection.",
+      "Create a shareable or printable collection summary."
+    ]
+  },
+  {
+    "id": "creative-prompts",
+    "title": "Creative Prompt Deck",
+    "description": "Help artists build and use their own decks of creative prompts.",
+    "domain": "Arts and hobbies",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Create prompt decks with themes and constraints.",
+      "Draw combinations while avoiding recent repeats.",
+      "Save completed work references alongside the prompts that inspired them."
+    ]
+  },
+  {
+    "id": "pattern-lab",
+    "title": "Pattern Lab",
+    "description": "Help makers explore repeating geometric patterns with adjustable rules.",
+    "domain": "Arts and hobbies",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Generate patterns using configurable symmetry rules.",
+      "Show how parameter changes affect repeat boundaries.",
+      "Export designs while preserving seamless repetition."
+    ]
+  },
+  {
+    "id": "binary-inspector",
+    "title": "Binary Inspector",
+    "description": "Make unfamiliar binary files inspectable without modifying them.",
+    "domain": "Systems programming",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Display offsets, hexadecimal bytes, and printable characters.",
+      "Search for byte patterns and jump to offsets.",
+      "Handle empty files and truncated ranges without crashing."
+    ]
+  },
+  {
+    "id": "process-snapshot-explorer",
+    "title": "Process Snapshot Explorer",
+    "description": "Help developers understand processes running on their own machine.",
+    "domain": "Systems programming",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Collect process identifiers, parent relationships, and resource snapshots.",
+      "Compare two snapshots and identify started or stopped processes.",
+      "Report unavailable metrics and permission failures explicitly."
+    ]
+  },
+  {
+    "id": "local-backup-workbench",
+    "title": "Local Backup Workbench",
+    "description": "Create a desktop-scale backup tool for user-selected directories.",
+    "domain": "Systems programming",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Preview files to add, update, or exclude before copying.",
+      "Keep a manifest with content checksums and backup history.",
+      "Restore a selected backup into a separate folder and verify its contents.",
+      "Report partial failures without claiming a complete backup."
+    ]
+  },
+  {
+    "id": "memory-arena-lab",
+    "title": "Memory Arena Lab",
+    "description": "Measure the trade-offs of bounded arena allocation for short-lived objects.",
+    "domain": "Systems programming",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Allocate aligned blocks from a fixed-capacity region.",
+      "Detect exhaustion and invalid reset usage.",
+      "Compare allocation throughput and peak memory against a baseline."
+    ]
+  },
+  {
+    "id": "job-runner",
+    "title": "Job Runner",
+    "description": "Execute local jobs with explicit concurrency and cancellation semantics.",
+    "domain": "Systems programming",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Queue jobs and enforce a configurable worker limit.",
+      "Capture exit codes and bounded output for each job.",
+      "Cancel running jobs and clean up child processes.",
+      "Recover queued work after a controlled restart."
+    ]
+  },
+  {
+    "id": "content-addressed-backup",
+    "title": "Content-addressed Backup",
+    "description": "Store repeated file contents once while preserving restorable directory snapshots.",
+    "domain": "Systems programming",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Chunk files and identify stored content by digest.",
+      "Track snapshot manifests and verify restored bytes.",
+      "Resume an interrupted backup without duplicating committed chunks.",
+      "Reclaim unreachable chunks without damaging retained snapshots."
+    ]
+  },
+  {
+    "id": "lock-free-queue-experiment",
+    "title": "Lock-free Queue Experiment",
+    "description": "Evaluate a bounded concurrent queue under a precisely stated producer and consumer model.",
+    "domain": "Systems programming",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Specify supported concurrency and memory-ordering assumptions.",
+      "Compare operation histories with a sequential reference model.",
+      "Exercise wraparound, full, and empty states under contention.",
+      "Measure throughput and tail latency against a lock-based baseline."
+    ]
+  },
+  {
+    "id": "virtual-memory-simulator",
+    "title": "Virtual Memory Simulator",
+    "description": "Explain page replacement and translation costs through reproducible memory traces.",
+    "domain": "Systems programming",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Model address translation, page faults, and a bounded translation cache.",
+      "Compare multiple replacement policies on the same trace.",
+      "Track dirty-page writebacks and working-set changes.",
+      "Check accounting invariants and export reproducible results."
+    ]
+  },
+  {
+    "id": "user-space-filesystem",
+    "title": "User-space Filesystem",
+    "description": "Expose a small persistent filesystem with documented crash behavior.",
+    "domain": "Systems programming",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Support directories, file reads, writes, renames, and deletion.",
+      "Define atomicity and durability boundaries for metadata updates.",
+      "Inject crashes between writes and verify recovery invariants.",
+      "Handle quota exhaustion and concurrent access without silent corruption."
+    ]
+  },
+  {
+    "id": "event-trace-viewer",
+    "title": "Event Trace Viewer",
+    "description": "Reconstruct a request from events emitted by several simulated services.",
+    "domain": "Distributed systems",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Group events by correlation identifier.",
+      "Display duration and parent-child relationships.",
+      "Flag missing spans and inconsistent timestamps."
+    ]
+  },
+  {
+    "id": "delivery-retry-simulator",
+    "title": "Delivery Retry Simulator",
+    "description": "Explore how unreliable delivery affects a simple producer and consumer.",
+    "domain": "Distributed systems",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Simulate dropped, delayed, and duplicated messages.",
+      "Display attempts and final delivery outcomes.",
+      "Compare fixed and exponential retry schedules with bounded attempts."
+    ]
+  },
+  {
+    "id": "service-workflow-sandbox",
+    "title": "Service Workflow Sandbox",
+    "description": "Build a local multi-service workflow for a fictional order process.",
+    "domain": "Distributed systems",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Separate order, inventory, and notification responsibilities.",
+      "Trace requests across services and expose their health.",
+      "Demonstrate a successful flow and recoverable service failures.",
+      "Provide repeatable sample scenarios that run locally."
+    ]
+  },
+  {
+    "id": "idempotency-gateway",
+    "title": "Idempotency Gateway",
+    "description": "Prevent repeated client requests from repeating a committed operation.",
+    "domain": "Distributed systems",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Associate request keys with payload fingerprints and stored outcomes.",
+      "Reject a reused key with a conflicting payload.",
+      "Define behavior for concurrent duplicates and expired records.",
+      "Test a failure between operation completion and response delivery."
+    ]
+  },
+  {
+    "id": "durable-work-queue",
+    "title": "Durable Work Queue",
+    "description": "Deliver background work with explicit retry and acknowledgement semantics.",
+    "domain": "Distributed systems",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Persist queued work and worker acknowledgements.",
+      "Recover unacknowledged tasks after worker failure.",
+      "Bound retries and surface permanently failed tasks.",
+      "Demonstrate duplicate handling rather than claiming exactly-once execution."
+    ]
+  },
+  {
+    "id": "offline-collaborative-board",
+    "title": "Offline Collaborative Board",
+    "description": "Let several clients edit a shared board while connections come and go.",
+    "domain": "Distributed systems",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Record edits locally and synchronize after reconnection.",
+      "Resolve concurrent edits using documented conflict rules.",
+      "Keep deletion and reordering behavior consistent across clients.",
+      "Replay randomized partitions and verify eventual convergence."
+    ]
+  },
+  {
+    "id": "logical-clock-lab",
+    "title": "Logical Clock Lab",
+    "description": "Distinguish causality from wall-clock ordering in a simulated distributed execution.",
+    "domain": "Distributed systems",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Generate histories with sends, receives, and local events.",
+      "Compare scalar and vector logical timestamps.",
+      "Identify concurrent events and causal relationships.",
+      "Verify results against a reference event graph."
+    ]
+  },
+  {
+    "id": "consensus-log-simulator",
+    "title": "Consensus Log Simulator",
+    "description": "Explore replicated log agreement under bounded, controlled failures.",
+    "domain": "Distributed systems",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Model leader changes, log replication, and commit decisions.",
+      "Inject partitions, delayed messages, and node restarts.",
+      "Check that committed entries never disagree across nodes.",
+      "Save failing event schedules for deterministic replay."
+    ]
+  },
+  {
+    "id": "partitioned-key-value-service",
+    "title": "Partitioned Key-value Service",
+    "description": "Build a small distributed store with explicit consistency and recovery guarantees.",
+    "domain": "Distributed systems",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Partition keys and maintain configurable replicas.",
+      "Define read and write behavior during partitions.",
+      "Recover stale replicas and verify convergence after repair.",
+      "Exercise node loss and rebalancing under concurrent traffic.",
+      "Measure latency and availability without claiming production readiness."
+    ]
+  },
+  {
+    "id": "query-plan-notebook",
+    "title": "Query Plan Notebook",
+    "description": "Help learners compare database queries and their observed execution plans.",
+    "domain": "Databases and storage",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Save queries alongside schema and sample data descriptions.",
+      "Record execution plans and repeated timing measurements.",
+      "Compare results before and after an index change."
+    ]
+  },
+  {
+    "id": "schema-change-tracker",
+    "title": "Schema Change Tracker",
+    "description": "Make changes between two database schema snapshots easy to inspect.",
+    "domain": "Databases and storage",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Represent tables, columns, keys, and indexes.",
+      "Report additions, removals, and incompatible type changes.",
+      "Export an ordered change report without applying it automatically."
+    ]
+  },
+  {
+    "id": "inventory-data-service",
+    "title": "Inventory Data Service",
+    "description": "Build a relational inventory service that preserves stock accounting.",
+    "domain": "Databases and storage",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Record products, locations, and stock movements.",
+      "Reject movements that violate declared stock rules.",
+      "Provide filtered history and paginated inventory queries.",
+      "Restore a fixture database and demonstrate consistent totals."
+    ]
+  },
+  {
+    "id": "index-benchmark-bench",
+    "title": "Index Benchmark Bench",
+    "description": "Measure when an index improves query performance and when it costs more.",
+    "domain": "Databases and storage",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Generate repeatable datasets with skew and duplicates.",
+      "Compare lookup, range, and insertion workloads.",
+      "Report index space and latency distributions.",
+      "Verify identical query results across configurations."
+    ]
+  },
+  {
+    "id": "append-only-record-store",
+    "title": "Append-only Record Store",
+    "description": "Persist records with a recoverable log and an in-memory lookup index.",
+    "domain": "Databases and storage",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Append checksummed records and rebuild indexes on startup.",
+      "Detect and recover from a partially written final record.",
+      "Implement deletion markers and compaction.",
+      "Verify live records survive interrupted compaction."
+    ]
+  },
+  {
+    "id": "database-migration-rehearsal",
+    "title": "Database Migration Rehearsal",
+    "description": "Evaluate schema migrations against disposable copies before release.",
+    "domain": "Databases and storage",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Run ordered migrations against versioned fixtures.",
+      "Detect data loss and constraint violations.",
+      "Compare old and new application query compatibility.",
+      "Capture duration and failures and provide an explicit rollback or forward-repair plan."
+    ]
+  },
+  {
+    "id": "serializable-schedule-checker",
+    "title": "Serializable Schedule Checker",
+    "description": "Identify transactional histories that violate a declared isolation model.",
+    "domain": "Databases and storage",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Accept read and write histories with transaction boundaries.",
+      "Build dependency graphs and detect cycles.",
+      "Return a minimal conflicting history when possible.",
+      "Validate known anomalies and valid schedules."
+    ]
+  },
+  {
+    "id": "mini-query-engine",
+    "title": "Mini Query Engine",
+    "description": "Execute a defined subset of relational queries over local data.",
+    "domain": "Databases and storage",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Parse selection, projection, joins, and aggregation.",
+      "Produce an inspectable logical and physical plan.",
+      "Compare join strategies with a simple cost estimate.",
+      "Check results against a reference database on generated fixtures."
+    ]
+  },
+  {
+    "id": "versioned-storage-engine",
+    "title": "Versioned Storage Engine",
+    "description": "Explore transactional reads over multiple versions of stored records.",
+    "domain": "Databases and storage",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Maintain committed versions and snapshot visibility rules.",
+      "Detect conflicting writes under a documented isolation level.",
+      "Recover committed state from a write-ahead log.",
+      "Reclaim obsolete versions without breaking active readers.",
+      "Run crash and concurrent-transaction histories against invariants."
+    ]
+  },
+  {
+    "id": "http-exchange-inspector",
+    "title": "HTTP Exchange Inspector",
+    "description": "Make HTTP requests and responses readable for a learner using local test endpoints.",
+    "domain": "Networking",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Display methods, status codes, headers, and body sizes.",
+      "Measure request duration and show timeout errors.",
+      "Redact configured sensitive headers when exporting sessions."
+    ]
+  },
+  {
+    "id": "subnet-planner",
+    "title": "Subnet Planner",
+    "description": "Help a lab designer reason about address ranges and allocations.",
+    "domain": "Networking",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Calculate network ranges from address and prefix inputs.",
+      "Detect overlaps among proposed subnets.",
+      "Explain invalid inputs and export an allocation table."
+    ]
+  },
+  {
+    "id": "local-chat-network",
+    "title": "Local Chat Network",
+    "description": "Create a multi-client chat service for a private development network.",
+    "domain": "Networking",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Support named rooms and a bounded message history.",
+      "Show connection state and reconnect without duplicating messages.",
+      "Handle malformed messages and disconnected peers.",
+      "Exercise multiple local clients and document capacity limits."
+    ]
+  },
+  {
+    "id": "dns-cache-simulator",
+    "title": "DNS Cache Simulator",
+    "description": "Explore resolver caching with synthetic records and a controllable clock.",
+    "domain": "Networking",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Resolve a defined record set and follow aliases with loop detection.",
+      "Expire cached positive and negative results by policy.",
+      "Show cache hits, misses, and query chains.",
+      "Test record changes and simulated time jumps."
+    ]
+  },
+  {
+    "id": "traffic-shaping-lab",
+    "title": "Traffic Shaping Lab",
+    "description": "Compare rate-limiting policies on reproducible request traces.",
+    "domain": "Networking",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Model token-bucket and sliding-window policies.",
+      "Support independent clients and shared quotas.",
+      "Measure accepted traffic, rejected bursts, and fairness.",
+      "Test boundary timestamps and sustained overload."
+    ]
+  },
+  {
+    "id": "reverse-proxy-playground",
+    "title": "Reverse Proxy Playground",
+    "description": "Route traffic among local services while exposing failure behavior.",
+    "domain": "Networking",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Configure route matching and backend selection.",
+      "Enforce timeouts, request-size limits, and bounded buffering.",
+      "Handle unhealthy backends and graceful configuration reloads.",
+      "Measure latency overhead and validate streamed responses."
+    ]
+  },
+  {
+    "id": "reliable-delivery-protocol",
+    "title": "Reliable Delivery Protocol",
+    "description": "Deliver ordered data over a simulated lossy datagram channel.",
+    "domain": "Networking",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Define sequencing, acknowledgements, and retransmission behavior.",
+      "Handle reordering, duplication, and bounded sequence wraparound.",
+      "Verify output bytes match input across seeded loss patterns.",
+      "Compare useful throughput and retransmission overhead."
+    ]
+  },
+  {
+    "id": "packet-trace-analyzer",
+    "title": "Packet Trace Analyzer",
+    "description": "Diagnose selected transport-level problems from user-supplied packet captures.",
+    "domain": "Networking",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Parse supported capture formats with bounds checking.",
+      "Reconstruct flows and identify retransmissions and out-of-order packets.",
+      "Report incomplete captures and uncertain interpretations.",
+      "Validate findings against generated traffic with known faults."
+    ]
+  },
+  {
+    "id": "network-routing-simulator",
+    "title": "Network Routing Simulator",
+    "description": "Study routing convergence and forwarding loops in changing topologies.",
+    "domain": "Networking",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Model links, costs, failures, and routing announcements.",
+      "Implement two routing strategies over the same topology.",
+      "Track convergence time, unreachable nodes, and transient loops.",
+      "Replay deterministic failure schedules and visualize route changes."
+    ]
+  },
+  {
+    "id": "file-integrity-watch",
+    "title": "File Integrity Watch",
+    "description": "Detect unexpected changes in user-selected local files.",
+    "domain": "Security engineering",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Create a baseline of paths, sizes, and content hashes.",
+      "Report added, modified, and missing files.",
+      "Handle inaccessible files and exclude configured paths."
+    ]
+  },
+  {
+    "id": "permission-matrix-explorer",
+    "title": "Permission Matrix Explorer",
+    "description": "Help a team inspect access rules for a fictional application.",
+    "domain": "Security engineering",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Define users, roles, resources, and allowed actions.",
+      "Explain why a proposed action is allowed or denied.",
+      "Detect conflicting rules and export reviewable policy snapshots."
+    ]
+  },
+  {
+    "id": "secure-notes-workspace",
+    "title": "Secure Notes Workspace",
+    "description": "Protect local notes behind a user-managed secret.",
+    "domain": "Security engineering",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Use a maintained authenticated-encryption library for stored notes.",
+      "Define locking, unlocking, and failed-unlock behavior.",
+      "Avoid exposing plaintext in exports and ordinary logs.",
+      "Document key-loss consequences and test corrupted storage handling."
+    ]
+  },
+  {
+    "id": "secret-redaction-filter",
+    "title": "Secret Redaction Filter",
+    "description": "Reduce accidental credential leakage in synthetic application logs.",
+    "domain": "Security engineering",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Detect configured secret formats and structured sensitive fields.",
+      "Redact values while preserving useful diagnostic context.",
+      "Measure false positives and missed secrets on labeled fixtures.",
+      "Handle multiline records and malformed input without leaking matched values."
+    ]
+  },
+  {
+    "id": "authorization-policy-engine",
+    "title": "Authorization Policy Engine",
+    "description": "Evaluate fine-grained access rules consistently across application actions.",
+    "domain": "Security engineering",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Support roles plus contextual resource attributes.",
+      "Default to denial when required context is missing.",
+      "Produce an explanation trace for each decision.",
+      "Test privilege boundaries, rule precedence, and policy updates."
+    ]
+  },
+  {
+    "id": "audit-evidence-pipeline",
+    "title": "Audit Evidence Pipeline",
+    "description": "Record application security events in a verifiable history.",
+    "domain": "Security engineering",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Capture actor, action, resource, outcome, and correlation information.",
+      "Protect stored history with a verifiable hash chain or equivalent mechanism.",
+      "Detect deletion, reordering, and modification in test copies.",
+      "Apply redaction and retention policies without claiming absolute tamper prevention."
+    ]
+  },
+  {
+    "id": "capability-access-sandbox",
+    "title": "Capability Access Sandbox",
+    "description": "Compare capability-based permissions with broad ambient authority in a toy service.",
+    "domain": "Security engineering",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Issue narrowly scoped capabilities with expiry and delegation limits.",
+      "Reject forged, expired, and over-scoped requests.",
+      "Define revocation behavior and test concurrent use.",
+      "Explain the authority required for each allowed operation."
+    ]
+  },
+  {
+    "id": "dependency-risk-workbench",
+    "title": "Dependency Risk Workbench",
+    "description": "Prioritize dependency review using imported inventories and advisory fixtures.",
+    "domain": "Security engineering",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Normalize dependency identities and transitive relationships.",
+      "Match advisory version ranges against installed versions.",
+      "Separate known matches, ambiguous mappings, and missing data.",
+      "Explain upgrade paths and why each issue was prioritized."
+    ]
+  },
+  {
+    "id": "identity-session-lab",
+    "title": "Identity Session Lab",
+    "description": "Build a local identity service with explicit account and session threat boundaries.",
+    "domain": "Security engineering",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Support registration, authentication, recovery, and session revocation using maintained security libraries.",
+      "Enforce secure credential storage, throttling, and session expiry.",
+      "Test replay, concurrent revocation, and authorization boundary cases with synthetic accounts.",
+      "Document a threat model and distinguish tested controls from unverified security claims."
+    ]
+  },
+  {
+    "id": "expression-calculator",
+    "title": "Expression Calculator",
+    "description": "Evaluate arithmetic expressions while explaining invalid syntax.",
+    "domain": "Compilers and languages",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Handle precedence, parentheses, and a defined numeric format.",
+      "Report error positions for malformed expressions.",
+      "Test division by zero and deeply nested input."
+    ]
+  },
+  {
+    "id": "syntax-tree-explorer",
+    "title": "Syntax Tree Explorer",
+    "description": "Make the structure of a tiny programming language visible.",
+    "domain": "Compilers and languages",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Tokenize and parse variables, expressions, and assignments.",
+      "Show a syntax tree linked to source positions.",
+      "Recover from selected syntax errors and display useful diagnostics."
+    ]
+  },
+  {
+    "id": "configuration-language-toolkit",
+    "title": "Configuration Language Toolkit",
+    "description": "Give a small configuration language a complete editing and validation workflow.",
+    "domain": "Compilers and languages",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Parse nested values and validate them against a schema.",
+      "Report duplicate keys, unknown fields, and type mismatches.",
+      "Format documents consistently without changing their meaning.",
+      "Provide fixture files and an interactive validation preview."
+    ]
+  },
+  {
+    "id": "bytecode-stepper",
+    "title": "Bytecode Stepper",
+    "description": "Explain execution of a small stack-machine instruction set.",
+    "domain": "Compilers and languages",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Load bytecode and step through instructions.",
+      "Show stack, instruction pointer, and variable state.",
+      "Detect invalid jumps and stack underflow.",
+      "Compare execution results with a reference evaluator."
+    ]
+  },
+  {
+    "id": "typed-mini-language",
+    "title": "Typed Mini Language",
+    "description": "Reject type errors before executing programs in a small language.",
+    "domain": "Compilers and languages",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Support bindings, functions, conditionals, and a documented type system.",
+      "Explain incompatible types with source locations.",
+      "Evaluate valid programs with bounded execution.",
+      "Test lexical scope and nested function calls."
+    ]
+  },
+  {
+    "id": "language-tooling-service",
+    "title": "Language Tooling Service",
+    "description": "Provide practical editor assistance for a small custom language.",
+    "domain": "Compilers and languages",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Return diagnostics, symbol definitions, and references.",
+      "Support incremental document changes.",
+      "Offer context-appropriate completions without changing source silently.",
+      "Test stale requests, incomplete programs, and rename boundaries."
+    ]
+  },
+  {
+    "id": "dataflow-analysis-lab",
+    "title": "Dataflow Analysis Lab",
+    "description": "Analyze control-flow graphs to find a selected class of program facts.",
+    "domain": "Compilers and languages",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Compute a fixed point for liveness or reaching definitions.",
+      "Expose transfer functions and iteration steps.",
+      "Verify loops, unreachable blocks, and joins against hand-checked examples.",
+      "Compare worklist strategies without changing results."
+    ]
+  },
+  {
+    "id": "optimizing-bytecode-compiler",
+    "title": "Optimizing Bytecode Compiler",
+    "description": "Improve generated code while preserving the semantics of a tiny language.",
+    "domain": "Compilers and languages",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Generate a documented intermediate representation.",
+      "Apply constant propagation and dead-code elimination.",
+      "Compare optimized and unoptimized execution across generated programs.",
+      "Explain transformations and retain useful source mapping."
+    ]
+  },
+  {
+    "id": "incremental-build-compiler",
+    "title": "Incremental Build Compiler",
+    "description": "Recompile only affected parts of a multi-file language project.",
+    "domain": "Compilers and languages",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Track dependencies and invalidate affected compilation units.",
+      "Cache artifacts using content and configuration fingerprints.",
+      "Detect cycles and report diagnostics with source locations.",
+      "Verify clean and incremental builds produce equivalent results.",
+      "Benchmark small edits and dependency-wide changes."
+    ]
+  },
+  {
+    "id": "environment-diff",
+    "title": "Environment Diff",
+    "description": "Find configuration drift between two exported environment snapshots.",
+    "domain": "Cloud and infrastructure",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Compare keys and values with configurable secret masking.",
+      "Distinguish missing, extra, and changed settings.",
+      "Export a review report without modifying either environment."
+    ]
+  },
+  {
+    "id": "service-health-dashboard",
+    "title": "Service Health Dashboard",
+    "description": "Monitor a handful of local services without hiding partial failures.",
+    "domain": "Cloud and infrastructure",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Poll declared health endpoints with timeouts.",
+      "Show recent availability and response times.",
+      "Distinguish failed checks from missing observations.",
+      "Bound retained history and avoid overlapping checks."
+    ]
+  },
+  {
+    "id": "release-checklist-service",
+    "title": "Release Checklist Service",
+    "description": "Coordinate a small application release with auditable readiness checks.",
+    "domain": "Cloud and infrastructure",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Define checks, owners, evidence links, and release versions.",
+      "Track approval and failed checks without overwriting history.",
+      "Prevent a release from being marked ready while required checks fail.",
+      "Export a release record and support repeatable demo data."
+    ]
+  },
+  {
+    "id": "resource-packing-simulator",
+    "title": "Resource Packing Simulator",
+    "description": "Compare placement strategies for workloads with CPU and memory requests.",
+    "domain": "Cloud and infrastructure",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Accept node capacities and workload resource requirements.",
+      "Reject placements that exceed declared capacity.",
+      "Compare first-fit and best-fit utilization.",
+      "Explain unschedulable workloads and fragmentation."
+    ]
+  },
+  {
+    "id": "deployment-rollout-simulator",
+    "title": "Deployment Rollout Simulator",
+    "description": "Understand when a staged deployment should continue, pause, or roll back.",
+    "domain": "Cloud and infrastructure",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Model versions, replica health, and traffic allocation.",
+      "Evaluate configurable health thresholds over observation windows.",
+      "Inject failures and show resulting rollout decisions.",
+      "Preserve capacity constraints during replacement."
+    ]
+  },
+  {
+    "id": "self-hosted-job-platform",
+    "title": "Self-hosted Job Platform",
+    "description": "Run isolated development jobs with quotas and recoverable state.",
+    "domain": "Cloud and infrastructure",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Accept jobs with resource limits and capture artifacts.",
+      "Use supported isolation mechanisms and document their limits.",
+      "Track queued, running, cancelled, and failed states.",
+      "Recover abandoned jobs after a controller restart.",
+      "Measure queue delay and execution duration under load."
+    ]
+  },
+  {
+    "id": "autoscaling-control-lab",
+    "title": "Autoscaling Control Lab",
+    "description": "Study oscillation and lag in a workload-driven scaling controller.",
+    "domain": "Cloud and infrastructure",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Model arrival rate, service time, and startup delay.",
+      "Implement thresholds, cooldowns, and bounded replica counts.",
+      "Compare latency and resource cost under burst traces.",
+      "Identify unstable behavior using repeatable scenarios."
+    ]
+  },
+  {
+    "id": "desired-state-controller",
+    "title": "Desired-state Controller",
+    "description": "Reconcile declared resources with a simulated infrastructure inventory.",
+    "domain": "Cloud and infrastructure",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Compute idempotent actions from desired and observed state.",
+      "Retry transient failures without duplicating resources.",
+      "Handle drift, deletion, and conflicting updates.",
+      "Expose reconciliation history and test convergence."
+    ]
+  },
+  {
+    "id": "multi-tenant-deployment-control-plane",
+    "title": "Multi-tenant Deployment Control Plane",
+    "description": "Manage isolated application deployments on a local cluster or simulator.",
+    "domain": "Cloud and infrastructure",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Represent tenants, quotas, versions, and deployment state.",
+      "Enforce ownership boundaries on control operations.",
+      "Reconcile failed and interrupted rollouts.",
+      "Test controller restart, stale observations, and resource exhaustion.",
+      "Expose audit records and resource usage per tenant."
+    ]
+  },
+  {
+    "id": "delimited-data-profiler",
+    "title": "Delimited Data Profiler",
+    "description": "Summarize the quality of a user-supplied tabular dataset.",
+    "domain": "Data engineering",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Report missing values, inferred types, and duplicate rows.",
+      "Show malformed rows without silently dropping them.",
+      "Export a reproducible summary with input metadata."
+    ]
+  },
+  {
+    "id": "dataset-cleaning-workbench",
+    "title": "Dataset Cleaning Workbench",
+    "description": "Make small data-cleaning operations explicit and reversible.",
+    "domain": "Data engineering",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Preview transformations before applying them.",
+      "Track an ordered transformation recipe.",
+      "Compare row counts and value changes at each step.",
+      "Export cleaned data and a replayable recipe."
+    ]
+  },
+  {
+    "id": "public-data-explorer",
+    "title": "Public Data Explorer",
+    "description": "Turn a bundled open dataset into a useful searchable analytical application.",
+    "domain": "Data engineering",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Document provenance and field meanings.",
+      "Support filtering, aggregation, and downloadable results.",
+      "Handle missing values explicitly in charts and totals.",
+      "Validate aggregates against independently calculated fixture results."
+    ]
+  },
+  {
+    "id": "schema-compatibility-checker",
+    "title": "Schema Compatibility Checker",
+    "description": "Predict which record-schema changes will break producers or consumers.",
+    "domain": "Data engineering",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Define forward and backward compatibility rules for a supported schema format.",
+      "Compare required fields, types, defaults, and enumerations.",
+      "Produce specific incompatible record examples.",
+      "Validate against a fixture suite of supported changes."
+    ]
+  },
+  {
+    "id": "resumable-import-pipeline",
+    "title": "Resumable Import Pipeline",
+    "description": "Import large local files without restarting after every failure.",
+    "domain": "Data engineering",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Read data in bounded batches and record checkpoints.",
+      "Quarantine invalid records with reasons.",
+      "Resume without duplicating already committed rows.",
+      "Verify counts and checksums after simulated interruptions."
+    ]
+  },
+  {
+    "id": "change-data-replication-lab",
+    "title": "Change Data Replication Lab",
+    "description": "Maintain a derived dataset from a replayable source change log.",
+    "domain": "Data engineering",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Apply inserts, updates, and deletes with stable record identity.",
+      "Checkpoint progress and recover from duplicate events.",
+      "Handle schema changes according to an explicit compatibility policy.",
+      "Rebuild the destination and compare it with incremental state."
+    ]
+  },
+  {
+    "id": "streaming-quantile-sketch",
+    "title": "Streaming Quantile Sketch",
+    "description": "Estimate latency percentiles under a strict memory budget.",
+    "domain": "Data engineering",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Maintain a bounded summary of a numeric stream.",
+      "Compare estimates with exact quantiles on skewed fixtures.",
+      "Measure error and memory across stream sizes.",
+      "Document merge behavior and unsupported guarantees."
+    ]
+  },
+  {
+    "id": "event-time-window-processor",
+    "title": "Event-time Window Processor",
+    "description": "Aggregate out-of-order events using explicit lateness rules.",
+    "domain": "Data engineering",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Implement window assignment and event-time watermarks.",
+      "Handle late events with correction or rejection semantics.",
+      "Checkpoint state and restore consistent outputs.",
+      "Test boundary timestamps, duplicates, and idle sources."
+    ]
+  },
+  {
+    "id": "local-analytical-platform",
+    "title": "Local Analytical Platform",
+    "description": "Build a reproducible pipeline from raw files to queryable analytical datasets.",
+    "domain": "Data engineering",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Track source versions, transformations, and dataset lineage.",
+      "Support incremental updates and backfills.",
+      "Validate data contracts before publishing derived tables.",
+      "Recover failed runs without exposing partial outputs.",
+      "Benchmark query latency and rebuild cost on documented fixtures."
+    ]
+  },
+  {
+    "id": "classification-metrics-explorer",
+    "title": "Classification Metrics Explorer",
+    "description": "Explain a classifier using labeled predictions supplied by the user.",
+    "domain": "Machine learning",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Compute confusion matrices, precision, recall, and class support.",
+      "Compare threshold choices using supplied scores.",
+      "Handle undefined metrics explicitly and show class imbalance."
+    ]
+  },
+  {
+    "id": "text-classification-baseline",
+    "title": "Text Classification Baseline",
+    "description": "Classify a small bundled text dataset with a reproducible local baseline.",
+    "domain": "Machine learning",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Separate training and held-out examples without duplicate leakage.",
+      "Compare a simple learned classifier with a majority-class baseline.",
+      "Inspect misclassifications and per-class metrics.",
+      "Save the preprocessing rules used for evaluation."
+    ]
+  },
+  {
+    "id": "model-evaluation-workbench",
+    "title": "Model Evaluation Workbench",
+    "description": "Organize repeatable local experiments for a small supervised task.",
+    "domain": "Machine learning",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Version dataset splits and experiment parameters.",
+      "Compare baseline models on held-out metrics.",
+      "Show error slices and training versus validation behavior.",
+      "Export a model report with limitations and reproducibility steps."
+    ]
+  },
+  {
+    "id": "gradient-check-lab",
+    "title": "Gradient Check Lab",
+    "description": "Find errors in hand-written derivatives for a small differentiable model.",
+    "domain": "Machine learning",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Compare analytic gradients with numerical approximations.",
+      "Test multiple parameter scales and boundary cases.",
+      "Report absolute and relative error per parameter.",
+      "Explain cases where numerical checks become unreliable."
+    ]
+  },
+  {
+    "id": "similarity-search-benchmark",
+    "title": "Similarity Search Benchmark",
+    "description": "Compare exact and approximate neighbor search on local vectors.",
+    "domain": "Machine learning",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Generate or import a fixed vector dataset and query set.",
+      "Measure recall against exact nearest neighbors.",
+      "Compare build time, query latency, and memory.",
+      "Expose distance metric and indexing parameters."
+    ]
+  },
+  {
+    "id": "offline-recommendation-sandbox",
+    "title": "Offline Recommendation Sandbox",
+    "description": "Evaluate recommendations from a bundled interaction dataset.",
+    "domain": "Machine learning",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Use time-aware train and evaluation splits.",
+      "Compare popularity and personalized baselines.",
+      "Measure ranking quality and item coverage.",
+      "Inspect cold-start behavior and popularity bias.",
+      "Serve recommendations locally without paid inference APIs."
+    ]
+  },
+  {
+    "id": "calibration-experiment",
+    "title": "Calibration Experiment",
+    "description": "Measure whether predicted confidence agrees with observed accuracy.",
+    "domain": "Machine learning",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Compute reliability bins and a declared calibration metric.",
+      "Compare raw and calibrated scores on separate held-out data.",
+      "Report sensitivity to binning and sample size.",
+      "Prevent fitting calibration parameters on the final test set."
+    ]
+  },
+  {
+    "id": "tiny-autodiff-engine",
+    "title": "Tiny Autodiff Engine",
+    "description": "Train a small model using an inspectable automatic differentiation engine.",
+    "domain": "Machine learning",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Build computation graphs for a documented set of tensor operations.",
+      "Accumulate gradients correctly through shared graph branches.",
+      "Check gradients numerically on small cases.",
+      "Train a toy model and compare losses with a reference implementation."
+    ]
+  },
+  {
+    "id": "local-ml-serving-lab",
+    "title": "Local ML Serving Lab",
+    "description": "Serve a local model while testing versioning, performance, and input drift.",
+    "domain": "Machine learning",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Version model artifacts and input schemas together.",
+      "Batch requests with bounded queues and timeouts.",
+      "Compare versions on fixed evaluation fixtures before switching traffic.",
+      "Track latency, errors, and input-distribution changes.",
+      "Demonstrate rollback without mixing incompatible preprocessing versions."
+    ]
+  },
+  {
+    "id": "accessible-form-lab",
+    "title": "Accessible Form Lab",
+    "description": "Build a form that remains usable with keyboard navigation and invalid inputs.",
+    "domain": "Web engineering",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Associate labels and instructions with every control.",
+      "Show field-level errors while preserving entered values.",
+      "Verify keyboard order, focus recovery, and a narrow-screen layout."
+    ]
+  },
+  {
+    "id": "bookmark-search-desk",
+    "title": "Bookmark Search Desk",
+    "description": "Search and organize a locally stored collection of technical references.",
+    "domain": "Web engineering",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Import bookmarks and normalize duplicate addresses.",
+      "Filter by tags and search titles and notes.",
+      "Support export and recovery from malformed imports.",
+      "Keep the interface usable with several thousand records."
+    ]
+  },
+  {
+    "id": "issue-tracking-workspace",
+    "title": "Issue Tracking Workspace",
+    "description": "Manage a small technical project through a complete issue workflow.",
+    "domain": "Web engineering",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Create issues with status, priority, and discussion history.",
+      "Filter and paginate work without losing URL state.",
+      "Enforce declared permissions for project actions.",
+      "Handle validation, loading, and failure states across the main flows."
+    ]
+  },
+  {
+    "id": "request-cache-lab",
+    "title": "Request Cache Lab",
+    "description": "Explore cache invalidation for a data-fetching client.",
+    "domain": "Web engineering",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Deduplicate concurrent requests for the same resource.",
+      "Handle freshness, invalidation, and stale responses.",
+      "Prevent an older response from overwriting newer state.",
+      "Test cancellation and recoverable request errors."
+    ]
+  },
+  {
+    "id": "realtime-presence-board",
+    "title": "Realtime Presence Board",
+    "description": "Show who is active in a shared workspace without treating stale connections as live.",
+    "domain": "Web engineering",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Join and leave rooms with user-scoped presence state.",
+      "Expire disconnected sessions using a documented heartbeat policy.",
+      "Reconnect and reconcile state without duplicate participants.",
+      "Test multiple tabs and temporary connection loss."
+    ]
+  },
+  {
+    "id": "offline-first-project-workspace",
+    "title": "Offline-first Project Workspace",
+    "description": "Keep a project-management application usable without a network.",
+    "domain": "Web engineering",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Persist edits locally and show synchronization status.",
+      "Queue changes and retry safely after reconnecting.",
+      "Explain and resolve conflicts between concurrent edits.",
+      "Test reloads during pending updates and schema upgrades.",
+      "Keep keyboard and mobile interactions usable throughout."
+    ]
+  },
+  {
+    "id": "virtualized-layout-engine",
+    "title": "Virtualized Layout Engine",
+    "description": "Render large variable-height lists while preserving scroll position.",
+    "domain": "Web engineering",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Render only the visible range plus a bounded buffer.",
+      "Update measured heights without jumping the viewport.",
+      "Support insertion, deletion, and focus movement outside the current range.",
+      "Measure frame time and rendered element count on large fixtures."
+    ]
+  },
+  {
+    "id": "incremental-search-interface",
+    "title": "Incremental Search Interface",
+    "description": "Keep search responsive while indexing and ranking a large local document collection.",
+    "domain": "Web engineering",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Build and update an index without blocking typing.",
+      "Cancel stale searches and return stable ranked results.",
+      "Highlight matches with safe text rendering.",
+      "Benchmark indexing time, input responsiveness, and memory."
+    ]
+  },
+  {
+    "id": "collaborative-document-editor",
+    "title": "Collaborative Document Editor",
+    "description": "Edit structured documents concurrently across reconnecting browser clients.",
+    "domain": "Web engineering",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Represent text edits and document structure with explicit merge semantics.",
+      "Preserve selections and undo behavior across remote edits.",
+      "Persist history and recover after disconnection.",
+      "Test convergence under reordered and duplicated operations.",
+      "Define unsupported editing cases and benchmark large documents."
+    ]
+  },
+  {
+    "id": "offline-field-notes",
+    "title": "Offline Field Notes",
+    "description": "Capture notes on a mobile device without depending on connectivity.",
+    "domain": "Mobile and offline",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Create and edit timestamped notes locally.",
+      "Search notes and export a portable backup.",
+      "Recover gracefully when storage is unavailable or full."
+    ]
+  },
+  {
+    "id": "personal-sensor-journal",
+    "title": "Personal Sensor Journal",
+    "description": "Record device sensor readings for a user-controlled experiment.",
+    "domain": "Mobile and offline",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Request permission only when recording begins.",
+      "Display timestamped readings and recording gaps.",
+      "Pause recording and export the captured session.",
+      "Handle denied permissions and unsupported sensors."
+    ]
+  },
+  {
+    "id": "field-collection-app",
+    "title": "Field Collection App",
+    "description": "Collect structured observations with photos during an offline field visit.",
+    "domain": "Mobile and offline",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Define a form with validation and optional attachments.",
+      "Save drafts and resume interrupted sessions.",
+      "Search completed observations and export a bundle.",
+      "Indicate storage use and handle failed attachment writes."
+    ]
+  },
+  {
+    "id": "sync-conflict-viewer",
+    "title": "Sync Conflict Viewer",
+    "description": "Explain conflicts between two offline versions of the same record.",
+    "domain": "Mobile and offline",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Compare changes against a shared base version.",
+      "Identify independent edits and conflicting fields.",
+      "Let users choose a merged result without discarding alternatives.",
+      "Test deletions and missing base versions."
+    ]
+  },
+  {
+    "id": "resumable-media-transfer",
+    "title": "Resumable Media Transfer",
+    "description": "Upload user-selected media reliably across interrupted connections.",
+    "domain": "Mobile and offline",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Track chunk completion and resume after reconnecting.",
+      "Verify final content integrity.",
+      "Support cancellation and bounded retries.",
+      "Show progress that distinguishes queued bytes from acknowledged bytes."
+    ]
+  },
+  {
+    "id": "offline-inventory-client",
+    "title": "Offline Inventory Client",
+    "description": "Let field workers update a shared inventory while disconnected.",
+    "domain": "Mobile and offline",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Record local stock operations with stable identifiers.",
+      "Synchronize safely after repeated connection failures.",
+      "Flag conflicts that cannot be resolved automatically.",
+      "Support background interruption and app restart.",
+      "Explain the difference between local and confirmed stock totals."
+    ]
+  },
+  {
+    "id": "mobile-cache-budgeter",
+    "title": "Mobile Cache Budgeter",
+    "description": "Choose which offline resources to retain under a strict storage budget.",
+    "domain": "Mobile and offline",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Compare recency, frequency, and cost-aware eviction policies.",
+      "Protect pinned and in-use resources from eviction.",
+      "Replay access traces with changing resource sizes.",
+      "Measure hit rate, transfer cost, and storage usage."
+    ]
+  },
+  {
+    "id": "background-sync-state-machine",
+    "title": "Background Sync State Machine",
+    "description": "Model mobile synchronization when execution can stop at any transition.",
+    "domain": "Mobile and offline",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Define persisted states and valid transitions for queued operations.",
+      "Resume safely after termination at each transition.",
+      "Handle expired credentials, duplicate acknowledgements, and user cancellation.",
+      "Verify invariants using generated transition sequences."
+    ]
+  },
+  {
+    "id": "peer-to-peer-field-workspace",
+    "title": "Peer-to-peer Field Workspace",
+    "description": "Exchange selected records between nearby clients without a central server.",
+    "domain": "Mobile and offline",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Discover peers using a supported local transport.",
+      "Authenticate an explicit pairing and restrict shared collections.",
+      "Reconcile edits and deletions after repeated disconnects.",
+      "Verify data integrity and interrupted-transfer recovery.",
+      "Document platform limits and test multi-peer convergence."
+    ]
+  },
+  {
+    "id": "coordinate-transform-playground",
+    "title": "Coordinate Transform Playground",
+    "description": "Explain how translation, rotation, and scale change a shape.",
+    "domain": "Graphics and simulation",
+    "level": "beginner",
+    "size": "small",
+    "objectives": [
+      "Compose transforms and display resulting coordinates.",
+      "Let users change transform order and compare results.",
+      "Reset to a reproducible scene and handle invalid numeric inputs."
+    ]
+  },
+  {
+    "id": "grid-pathfinding-viewer",
+    "title": "Grid Pathfinding Viewer",
+    "description": "Compare route-finding algorithms in a user-edited grid.",
+    "domain": "Graphics and simulation",
+    "level": "beginner",
+    "size": "medium",
+    "objectives": [
+      "Create obstacles and weighted cells with start and goal points.",
+      "Animate explored cells and display the final path cost.",
+      "Compare results against a reference shortest-path calculation.",
+      "Handle unreachable goals and cancelled runs."
+    ]
+  },
+  {
+    "id": "interactive-particle-sandbox",
+    "title": "Interactive Particle Sandbox",
+    "description": "Build an explorable simulation of simple particles and boundaries.",
+    "domain": "Graphics and simulation",
+    "level": "beginner",
+    "size": "large",
+    "objectives": [
+      "Control initial conditions and pause or step the simulation.",
+      "Handle collisions under a documented model.",
+      "Save and reload a scene with reproducible initial conditions.",
+      "Show particle count and simulation time without blocking controls."
+    ]
+  },
+  {
+    "id": "spatial-index-benchmark",
+    "title": "Spatial Index Benchmark",
+    "description": "Reduce geometric search work using a spatial partition.",
+    "domain": "Graphics and simulation",
+    "level": "intermediate",
+    "size": "small",
+    "objectives": [
+      "Index generated points or rectangles with configurable distribution.",
+      "Compare nearest or range queries against brute force.",
+      "Verify identical results on boundary and duplicate-coordinate cases.",
+      "Measure build cost, query cost, and memory."
+    ]
+  },
+  {
+    "id": "software-rasterizer",
+    "title": "Software Rasterizer",
+    "description": "Render a small 3D scene through an inspectable graphics pipeline.",
+    "domain": "Graphics and simulation",
+    "level": "intermediate",
+    "size": "medium",
+    "objectives": [
+      "Transform geometry from world space to screen space.",
+      "Clip primitives and resolve visibility with a depth buffer.",
+      "Interpolate attributes under a documented shading model.",
+      "Test near-plane crossings and degenerate geometry."
+    ]
+  },
+  {
+    "id": "physics-replay-studio",
+    "title": "Physics Replay Studio",
+    "description": "Inspect and reproduce a bounded rigid-body simulation.",
+    "domain": "Graphics and simulation",
+    "level": "intermediate",
+    "size": "large",
+    "objectives": [
+      "Create bodies, constraints, and controllable initial conditions.",
+      "Step time and visualize collision or constraint information.",
+      "Save scenarios and replay them deterministically within stated tolerances.",
+      "Measure drift and compare results at different time steps."
+    ]
+  },
+  {
+    "id": "robust-geometry-predicates",
+    "title": "Robust Geometry Predicates",
+    "description": "Evaluate geometric decisions near floating-point precision limits.",
+    "domain": "Graphics and simulation",
+    "level": "advanced",
+    "size": "small",
+    "objectives": [
+      "Implement orientation and intersection predicates for a defined input range.",
+      "Compare results with a higher-precision reference.",
+      "Generate nearly collinear and extreme-scale cases.",
+      "Document failure bounds and performance trade-offs."
+    ]
+  },
+  {
+    "id": "ray-tracing-lab",
+    "title": "Ray Tracing Lab",
+    "description": "Render scenes while measuring quality and computational cost.",
+    "domain": "Graphics and simulation",
+    "level": "advanced",
+    "size": "medium",
+    "objectives": [
+      "Support a documented set of materials, lights, and camera controls.",
+      "Accelerate intersection queries with a spatial hierarchy.",
+      "Compare sampled output against a high-sample reference.",
+      "Measure render time and image error across sampling budgets."
+    ]
+  },
+  {
+    "id": "procedural-world-streaming",
+    "title": "Procedural World Streaming",
+    "description": "Explore a generated world larger than the active memory budget.",
+    "domain": "Graphics and simulation",
+    "level": "advanced",
+    "size": "large",
+    "objectives": [
+      "Generate deterministic chunks from a seed.",
+      "Load and evict chunks around the viewer within bounded memory.",
+      "Preserve edits separately from generated base terrain.",
+      "Avoid visible seams and handle interrupted chunk generation.",
+      "Measure frame time and streaming stalls during fast movement."
+    ]
+  }
+]

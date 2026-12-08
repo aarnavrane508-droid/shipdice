@@ -1,0 +1,42 @@
+SHIPDICE — DESIGN REVIEW / 8 DECEMBER 2026
+
+OPEN THE WEBSITE
+Extract the ZIP, then double-click ShipDice.html in a desktop browser.
+The complete website, styles, code, and 144 project briefs are embedded.
+No installation, API key, or internet connection is needed to explore it.
+Quote attribution links require internet access.
+
+REVIEW FLOW
+1. Try the optional welcome/profile setup, or skip it.
+2. Choose a domain, skill level, and project size.
+3. Spin the dial and read the project objectives and attributed quote.
+4. Save an idea, open Saved Ideas, and return to Discover.
+5. Resize the window to review the mobile layout.
+
+DESIGN DIRECTION
+Idea Instrument: a focused selection tool with a rotating dial.
+Black and gray surfaces, white text, Stone (#B3A794) controls.
+Small amber (#FFC66D) Stoic quotes appear below project results.
+The product supplies the idea and objectives; builders choose their stack.
+Profiles and saved ideas are browser-local, with no real accounts.
+
+FEEDBACK TO DISCUSS
+- Is the purpose clear within the first few seconds?
+- Does the wheel make choosing enjoyable without slowing you down?
+- Are the controls, project brief, and next action easy to understand?
+- Does the quote feel motivating and appropriately understated?
+- What looks crowded, too small, or unclear on mobile?
+- Would you build one of these projects? What is missing from the brief?
+
+REVIEW LIMITATIONS
+This is a prototype snapshot, not a public deployment.
+144 ideas cover 24 domains, including 108 technical briefs. All skill/size combinations in the 12 new technical domains are covered. Some original general-interest combinations still have no matches.
+Local-file storage and clipboard support vary by browser. Copy actions have
+manual fallbacks. Share this file or ZIP, not its file:// address.
+Profiles and saved ideas from the developer's browser are not included.
+
+SOURCE CODE
+The source folder contains the editable project and existing automated tests.
+With Node.js 22+: open a terminal in source, run npm run dev, then visit
+http://127.0.0.1:4173. Run npm test for the automated checks.
+No dependency installation is needed.

@@ -1,0 +1,15 @@
+dist/
+node_modules/
+.DS_Store
+review/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+.vercel/
+.netlify/
+.vscode/
+coverage/
+Thumbs.db

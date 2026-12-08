@@ -1,0 +1,14 @@
+{
+  "name": "shipdice",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A browser-local project idea instrument for builders. 144 briefs, 24 domains, no sign-up.",
+  "engines": { "node": ">=22" },
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.js",
+    "test": "node scripts/test.js",
+    "build": "node scripts/build.js",
+    "review": "node scripts/package-review.js"
+  }
+}

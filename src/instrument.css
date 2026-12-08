@@ -1,0 +1,163 @@
+/* Idea Instrument: quiet surfaces, precise controls, a single expressive dial. */
+:root { --ink:#eeeeee; --muted:#aaaaaa; --line:#444444; --mint:#b3a794; --green:#b3a794; --surface:#222222; --canvas:#151515; --dial-light:#333333; --dial-dark:#222222; background:var(--canvas); color:var(--ink); color-scheme:dark; font-family:Arial,Helvetica,sans-serif; }
+.wrap { width:min(1160px,calc(100% - 80px)); }
+.site-header { height:104px; border-color:var(--line); }
+.brand { font-size:2rem; letter-spacing:-2px; font-weight:800; }
+.brand-period { color:var(--ink); }
+nav { font:12px Consolas,monospace; text-transform:uppercase; letter-spacing:.05em; gap:16px; }
+nav a { border-radius:2px; padding:9px 2px; }
+nav a[aria-current] { color:var(--ink); background:transparent; box-shadow:0 2px 0 var(--ink); }
+nav a:hover { background:transparent; color:var(--mint); }
+.count { border-radius:2px; background:#333333; color:var(--ink); }
+#generator { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:72px; align-items:center; min-height:590px; padding:48px 0; }
+.instrument-controls,.instrument-output { min-width:0; }
+.intro { padding:0; }
+.intro .instrument-eyebrow,.welcome-eyebrow { font:11px Consolas,monospace; letter-spacing:.12em; color:var(--muted); margin-bottom:24px; }
+#intro-heading { font-size:clamp(40px,4.5vw,60px); line-height:1; letter-spacing:-3.3px; margin-bottom:25px; font-weight:700; }
+.intro>p { color:var(--muted); font-size:15px; line-height:1.6; }
+.intro .profile-context { font-size:13px; margin-top:10px; color:var(--muted); }
+#filters { grid-template-columns:1.2fr 1fr 1fr; gap:10px; margin-top:32px; }
+label { font-family:Consolas,monospace; font-size:14px; letter-spacing:.02em; text-transform:uppercase; font-weight:400; }
+select { min-height:45px; font-size:14px; border:1px solid #666666; border-radius:2px; background-color:var(--surface); color:var(--ink); padding-left:10px; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23a6ada0' stroke-width='1.5'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E"); }
+button { border-radius:3px; }
+.roll-button { grid-column:1/-1; width:max-content; margin-top:18px; padding:15px 22px; background:var(--mint); color:#151515; border:1px solid #b3a794; min-height:52px; gap:36px; font-size:15px; }
+.roll-button:hover { background:#c6bba5; }
+.roll-button span { color:inherit; font-size:24px; }
+.roll-button:disabled { cursor:wait; opacity:.7; }
+.filter-meta { justify-content:start; gap:18px; margin-top:8px; }
+.filter-meta p { font:11px Consolas,monospace; }
+.text-button { font-size:12px; }
+.instrument-baseline { display:flex; justify-content:space-between; gap:16px; border-top:1px solid var(--line); padding-top:17px; font:10px Consolas,monospace; letter-spacing:.1em; color:var(--muted); }
+#dial-stage { text-align:center; }
+.dial-caption { display:flex; justify-content:space-between; font:10px Consolas,monospace; letter-spacing:.09em; color:var(--muted); max-width:380px; margin:0 auto 24px; }
+.dial-machine { position:relative; width:min(100%,380px); aspect-ratio:1; margin:auto; isolation:isolate; }
+.dial-ticks { position:absolute; inset:0; border-radius:50%; background:repeating-conic-gradient(from -1deg,#aaaaaa 0deg 1deg,transparent 1deg 6deg); mask:radial-gradient(circle,transparent 66%,black 66%); }
+#dial-rotor { position:absolute; inset:17px; border-radius:50%; background:conic-gradient(var(--mint) 0deg 60deg,var(--dial-light) 60deg 120deg,var(--dial-dark) 120deg 180deg,var(--dial-light) 180deg 240deg,var(--dial-dark) 240deg 300deg,var(--dial-light) 300deg 360deg); border:1px solid var(--line); box-shadow:inset 0 0 0 10px var(--canvas),0 4px 0 #0c0c0c; }
+.dial-pointer { position:absolute; width:7px; height:32px; background:var(--ink); top:-4px; left:calc(50% - 3.5px); border-radius:2px; z-index:2; }
+.dial-hub { position:absolute; inset:33%; border-radius:50%; background:var(--ink); color:var(--canvas); border:8px solid var(--canvas); display:flex; flex-direction:column; align-items:center; justify-content:center; box-shadow:0 3px 6px #0003; }
+.dial-hub strong { font-size:42px; font-weight:600; letter-spacing:-2px; line-height:1.2; font-variant-numeric:tabular-nums; }
+.dial-hub span { font:8px Consolas,monospace; letter-spacing:.06em; margin-top:4px; }
+.dial-note { font:11px Consolas,monospace; color:var(--muted); margin:27px 0 0; }
+#reveal-now { margin-top:10px; }
+.card,.placeholder { border-radius:2px; background:var(--surface); border:1px solid var(--line); padding:30px; }
+.card { border-top:5px solid var(--mint); box-shadow:4px 5px 0 #0c0c0c; }
+.card h2 { font-size:32px; letter-spacing:-1.5px; }
+.card>p { color:var(--muted); font-size:15px; }
+.card h3 { font:11px Consolas,monospace; text-transform:uppercase; letter-spacing:.1em; margin-top:25px; color:var(--muted); }
+.card li { font-size:14px; color:#dddddd; }
+.card li::before { background:#b3a794; border-radius:0; width:4px; height:4px; }
+.tag { font:10px Consolas,monospace; padding:3px 0; border:0; border-radius:0; color:var(--muted); text-transform:uppercase; }
+.tag+.tag::before { content:"/"; margin-right:8px; color:#999999; }
+.tag:first-child { background:none; color:var(--mint); border:0; }
+.tags { gap:8px; margin-bottom:18px; }
+.card .actions { gap:8px; margin-top:25px; }
+.card button { font-size:12px; padding:10px 12px; }
+.save-button { background:var(--mint); color:#151515; border:1px solid #b3a794; }
+.save-button:hover { background:#c6bba5; }
+.secondary { border-color:#666666; background:transparent; color:var(--ink); }
+.secondary:hover { background:#333333; }
+.feedback { min-height:50px; }
+.feedback p { font-size:12px; color:var(--muted); }
+.saved-intro { padding:52px 0 30px; }
+.saved-row { background:var(--surface); border-radius:2px; border-color:var(--line); }
+.saved-row a { letter-spacing:-.6px; }
+.saved-meta { font-family:Consolas,monospace; }
+.saved-empty { border-radius:2px; background:var(--surface); border-color:var(--line); }
+.welcome-layout { gap:80px; min-height:650px; padding:50px 0; }
+.welcome-intro h1 { font-size:clamp(34px,4vw,50px); letter-spacing:-2.5px; }
+.welcome-intro h1 span { color:var(--mint); }
+.welcome-note>span { background:var(--mint); border-radius:3px; color:#151515; }
+.profile-card { border-radius:3px; border:1px solid var(--line); background:var(--surface); border-top:5px solid var(--mint); padding:30px; }
+.profile-card h2 { font-size:24px; letter-spacing:-.8px; }
+#profile-name { border-radius:2px; border-color:#666666; background:var(--canvas); font-size:16px; }
+.goal-option { font:14px Arial,sans-serif; text-transform:none; letter-spacing:0; border-radius:2px; border-color:#666666; }
+.goal-option:has(input:checked) { background:#333333; border-color:var(--mint); }
+.goal-option input { accent-color:var(--mint); }
+legend { font:14px Consolas,monospace; text-transform:uppercase; letter-spacing:.02em; }
+.profile-submit { background:var(--mint); color:#151515; border:1px solid #b3a794; }
+.profile-submit:hover { background:#c6bba5; }
+footer { display:flex; justify-content:space-between; gap:16px; font:10px Consolas,monospace; letter-spacing:.07em; margin-top:24px; color:var(--muted); }
+:focus-visible,.goal-option:focus-within { outline-color:var(--mint); }
+.skip-link { background:var(--mint); color:var(--canvas); }
+.filter-meta p,.text-button,.placeholder,.saved-empty p,.saved-row .saved-meta,.welcome-note p { color:var(--muted); }
+.text-button:hover { background:#333333; color:var(--ink); }
+.shelf-icon { background:#333333; color:var(--ink); }
+textarea { background:var(--canvas); color:var(--ink); border-color:#666666; }
+#profile-error { color:var(--ink); }
+button { background:var(--mint); color:var(--canvas); }
+button:hover { background:#c6bba5; }
+.secondary:hover,.text-button:hover { background:#333; }
+.project-quote { margin:24px 0 0; padding:0 4px; }
+.project-quote blockquote { margin:0; color:#ffc66d; font:italic 14px/1.7 Georgia,serif; text-wrap:pretty; }
+.project-quote figcaption { margin-top:8px; color:var(--muted); font:11px/1.6 Consolas,monospace; }
+.project-quote a { text-decoration-color:#666; text-underline-offset:3px; }
+.project-quote a:hover { color:var(--ink); }
+@media(max-width:950px) {
+  .wrap { width:calc(100% - 48px); }
+  #generator { gap:35px; }
+  #intro-heading { font-size:44px; letter-spacing:-2.5px; }
+  #filters { grid-template-columns:1fr 1fr; }
+  #filters>.field:first-child { grid-column:1/-1; }
+  .welcome-layout { gap:36px; }
+}
+@media(max-width:720px) {
+  .wrap { width:calc(100% - 36px); }
+  .site-header { height:auto; min-height:85px; gap:10px; }
+  .brand { font-size:28px; }
+  nav { font-size:10px; gap:10px; }
+  #generator { grid-template-columns:1fr; gap:32px; padding:32px 0; }
+  #intro-heading { font-size:43px; }
+  .intro .instrument-eyebrow { margin-bottom:18px; }
+  .intro>p { font-size:14px; }
+  #filters { margin-top:22px; }
+  select { font-size:16px; }
+  .roll-button { width:100%; margin-top:8px; justify-content:space-between; }
+  .dial-machine { max-width:300px; }
+  .dial-caption { max-width:300px; }
+  .card { padding:24px; }
+  .card h2 { font-size:30px; }
+  .card li { font-size:15px; }
+  .welcome-layout { grid-template-columns:1fr; gap:24px; padding:30px 0 15px; min-height:0; }
+  .welcome-intro h1 { font-size:36px; }
+  .instrument-baseline,footer { font-size:9px; }
+}
+@media(prefers-reduced-motion:reduce) { .card { animation:none; } }
+
+/* Welcome: one quiet, centered starting point. */
+.sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0; }
+body:has(#welcome-view:not([hidden])) .site-header { justify-content:center; border-bottom:0; height:88px; }
+body:has(#welcome-view:not([hidden])) footer { border-top:0; justify-content:center; }
+body:has(#welcome-view:not([hidden])) footer span:first-child { display:none; }
+#welcome-view .welcome-layout { display:flex; flex-direction:column; justify-content:center; gap:28px; min-height:calc(100svh - 190px); max-width:360px; margin:auto; padding:32px 0; }
+#welcome-view .welcome-intro { text-align:center; width:100%; }
+#welcome-view .welcome-intro h1 { margin:0 0 12px; font-size:36px; letter-spacing:-1.8px; }
+#welcome-view .welcome-intro>p { margin:0; font-size:14px; max-width:none; }
+#welcome-view .profile-card { width:100%; padding:0; border:0; background:transparent; box-shadow:none; }
+#welcome-view #profile-form { gap:18px; }
+#welcome-view label { font:12px Consolas,monospace; }
+#welcome-view .profile-submit { margin-top:6px; min-height:48px; }
+#welcome-view .profile-privacy { margin-top:18px; font-size:11px; }
+#welcome-view #skip-profile { margin-top:10px; }
+
+/* A focused first step; personalization stays available on demand. */
+body:has(#welcome-view:not([hidden])) .site-header { display:none; }
+body:has(#welcome-view:not([hidden])) footer { margin-top:0; color:#888; }
+#welcome-view .welcome-layout { min-height:calc(100svh - 66px); max-width:360px; padding:48px 0; gap:32px; }
+#welcome-view .welcome-wordmark { display:inline-block; margin-bottom:36px; color:var(--ink); font-size:28px; font-weight:800; letter-spacing:-1.8px; text-decoration:none; }
+#welcome-view .welcome-wordmark:hover { color:var(--mint); }
+#welcome-view .welcome-intro h1 { font-size:28px; line-height:1.18; letter-spacing:-1.1px; margin-bottom:12px; }
+#welcome-view .welcome-intro>p { font-size:14px; color:#aaa; }
+#welcome-view #profile-form { gap:16px; }
+#welcome-view label { text-transform:none; font:13px Arial,sans-serif; letter-spacing:0; margin-bottom:9px; }
+#welcome-view select,#welcome-view #profile-name { min-height:48px; background-color:#1b1b1b; border-color:#484848; border-radius:4px; }
+#welcome-view select:hover,#welcome-view #profile-name:hover { border-color:#888; }
+#profile-extra { border-bottom:1px solid #333; }
+#profile-extra summary { min-height:44px; padding:10px 0; font:13px/24px Arial,sans-serif; color:#bbb; cursor:pointer; }
+#profile-extra summary:hover { color:var(--ink); }
+#profile-extra summary span { float:right; color:#888; font-size:11px; }
+.profile-extra-fields { display:grid; gap:18px; padding:12px 0 22px; }
+#welcome-view .profile-submit { margin-top:2px; border-radius:4px; }
+#welcome-view #skip-profile { margin-top:14px; font-size:12px; text-decoration:none; color:#aaa; }
+#welcome-view #skip-profile:hover { color:var(--ink); text-decoration:underline; }
+#welcome-view .profile-privacy { margin-top:24px; color:#999; font-size:12px; }
+@media(max-width:400px) { #welcome-view .welcome-intro h1 { font-size:26px; } }
